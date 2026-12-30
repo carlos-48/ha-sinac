@@ -1,0 +1,8 @@
+{
+  "name": "Calidad del agua (SINAC)",
+  "country": [
+    "ES"
+  ],
+  "homeassistant": "2026.12.0",
+  "render_readme": true
+}

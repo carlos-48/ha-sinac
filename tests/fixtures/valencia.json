@@ -1,0 +1,1887 @@
+{
+ "network_id": 187,
+ "name": "RED DE DISTRIBUCION DE VALENCIA -1",
+ "operator": "GLOBAL OMNIUM",
+ "supplies": [
+  {
+   "locality": "CASAS DE BÀRCENA",
+   "population": 104,
+   "percentage": 100.0
+  },
+  {
+   "locality": "PUEBLO NUEVO",
+   "population": 848,
+   "percentage": 100.0
+  },
+  {
+   "locality": "VALÈNCIA",
+   "population": 759838,
+   "percentage": 95.0
+  }
+ ],
+ "origins": [
+  "Río/Embalse/Canal (3)",
+  "Pozo Entubado (9)"
+ ],
+ "treatments": [
+  {
+   "name": "TRATAMIENTO - 1",
+   "processes": [
+    "Desbaste",
+    "Preoxidacion - Con derivados del cloro",
+    "Corrección pH",
+    "Adsorción",
+    "Coagulación / floculación",
+    "Decantación - Lamelar",
+    "Desinfección - Químicos",
+    "Filtración con lecho filtrante",
+    "Desinfección - Rayos Ultravioleta",
+    "Desinfección - Químicos"
+   ]
+  },
+  {
+   "name": "TRATAMIENTO - 2",
+   "processes": [
+    "Desbaste",
+    "Preoxidacion - Con derivados del cloro",
+    "Corrección pH",
+    "Ozonización",
+    "Adsorción",
+    "Coagulación / floculación",
+    "Decantación - Acelator o Pulsator",
+    "Desinfección - Químicos",
+    "Filtración con lecho filtrante - Filtros abiertos",
+    "Desinfección - Químicos"
+   ]
+  }
+ ],
+ "recommendation": null,
+ "incidents": null,
+ "bulletins": [
+  {
+   "id": 19224610,
+   "kind": "control",
+   "sampled_on": "2026-12-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224612,
+   "kind": "control",
+   "sampled_on": "2026-12-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224616,
+   "kind": "control",
+   "sampled_on": "2026-12-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224613,
+   "kind": "control",
+   "sampled_on": "2026-12-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224617,
+   "kind": "control",
+   "sampled_on": "2026-12-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224603,
+   "kind": "control",
+   "sampled_on": "2026-12-13",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224601,
+   "kind": "control",
+   "sampled_on": "2026-12-13",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224602,
+   "kind": "control",
+   "sampled_on": "2026-12-13",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224608,
+   "kind": "control",
+   "sampled_on": "2026-12-13",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19224562,
+   "kind": "control",
+   "sampled_on": "2026-12-12",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19108498,
+   "kind": "complete",
+   "sampled_on": "2026-11-02",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18925171,
+   "kind": "complete",
+   "sampled_on": "2026-10-05",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18925166,
+   "kind": "complete",
+   "sampled_on": "2026-10-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784127,
+   "kind": "complete",
+   "sampled_on": "2026-09-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18606596,
+   "kind": "complete",
+   "sampled_on": "2026-08-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18606584,
+   "kind": "complete",
+   "sampled_on": "2026-08-03",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18455325,
+   "kind": "complete",
+   "sampled_on": "2026-07-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18380562,
+   "kind": "complete",
+   "sampled_on": "2026-06-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18169253,
+   "kind": "complete",
+   "sampled_on": "2026-05-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18245918,
+   "kind": "complete",
+   "sampled_on": "2026-05-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19072799,
+   "kind": "radioactivity",
+   "sampled_on": "2026-11-02",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19022208,
+   "kind": "radioactivity",
+   "sampled_on": "2026-10-05",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19022205,
+   "kind": "radioactivity",
+   "sampled_on": "2026-10-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784166,
+   "kind": "radioactivity",
+   "sampled_on": "2026-09-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784178,
+   "kind": "radioactivity",
+   "sampled_on": "2026-08-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  }
+ ],
+ "parameters": [
+  {
+   "code": "001",
+   "name": "Escherichia coli",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "002",
+   "name": "Enterococo",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "003",
+   "name": "Clostridium perfringens (incluidas las esporas)",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-11-13",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "005",
+   "name": "Acrilamida (CAS 79-06-01)",
+   "value": 0.03,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "006",
+   "name": "Antimonio",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "007",
+   "name": "Arsénico",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "008",
+   "name": "Benceno (CAS 71-43-2)",
+   "value": 0.2,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "009",
+   "name": "Benzo(a)pireno (CAS 50-32-8)",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "010",
+   "name": "Bisfenol a (CAS 80-05-7)",
+   "value": 0.03,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "011",
+   "name": "Boro",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "012",
+   "name": "Bromato",
+   "value": 3.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "013",
+   "name": "Cadmio",
+   "value": 0.1,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "014",
+   "name": "Cianuro total",
+   "value": 5.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "015",
+   "name": "Clorato",
+   "value": 0.05,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "016",
+   "name": "Clorito",
+   "value": 0.02,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "017",
+   "name": "Cloruro de Vinilo (CAS 75-01-4)",
+   "value": 0.15,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "018",
+   "name": "Cobre",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "019",
+   "name": "Cromo total",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "020",
+   "name": "1,2-Dicloroetano (CAS 107-06-2)",
+   "value": 0.2,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "021",
+   "name": "Epiclorhidrina (CAS 106-89-8)",
+   "value": 0.03,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "022",
+   "name": "Fluoruro",
+   "value": 0.2,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "023",
+   "name": "Mercurio",
+   "value": 0.1,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "025",
+   "name": "Níquel",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "026",
+   "name": "Nitrato",
+   "value": 4.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "027",
+   "name": "Nitritos",
+   "value": 0.02,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-13",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "029",
+   "name": "Plomo",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "030",
+   "name": "Selenio",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "031",
+   "name": "Uranio",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "032",
+   "name": "Suma 5 AHAs",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "032,1",
+   "name": "Ácido monocloroacético CAS 79-11-8",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "032,2",
+   "name": "Ácido dicloroacético CAS 79-43-6",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "032,3",
+   "name": "Ácido tricloroacético CAS 76-03-9",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "032,4",
+   "name": "Ácido monobromoacético CAS 79-08-3",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "032,5",
+   "name": "Ácido dibromoacético CAS 631-64-1",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "033",
+   "name": "Suma 4 Hidrocarburos Policíclicos Aromáticos (HPA)",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "033,1",
+   "name": "Benzo(b)fluoranteno CAS 205-99-2",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "033,2",
+   "name": "Benzo(ghi)perileno CAS 191-24-2",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "033,3",
+   "name": "Benzo(k)fluoranteno CAS 207-08-9",
+   "value": 0.0001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "033,4",
+   "name": "Indeno(1,2,3-cd)pireno CAS 193-39-5",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034",
+   "name": "Suma 20 PFAs",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,1",
+   "name": "Ácido perfluorooctanoico PFOA CAS 335-67-1",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,10",
+   "name": "Ácido perfluorododecanoico (PFDoDA) CAS: 307-55-1",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,11",
+   "name": "Ácido perfluoroheptano sulfónico (PFHpS) CAS: 375-92-8",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,12",
+   "name": "Ácido perfluoroheptanoico (PFHpA) CAS: 375-85-9",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,13",
+   "name": "Ácido perfluorohexanoico (PFHxA) CAS: 307-24-4",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,14",
+   "name": "Ácido perfluorononanosulfónico (PFNS) CAS: 68259-12-1",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,15",
+   "name": "Ácido perfluoropentanosulfónico (PFPeS) CAS: 2706-91-4",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,16",
+   "name": "Ácido perfluoropentanoico (PFPeA) CAS: 2706-90-3",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,17",
+   "name": "Ácido perfluorotridecano sulfónico (PFTris) CAS: -",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,18",
+   "name": "Ácido perfluorotridecanoico (PFTrDA) CAS: 72629-94-8",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,19",
+   "name": "Ácido perfluoroundecano sulfónico (PFUnS) CAS: 749786-16-1",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,2",
+   "name": "Ácido perfluorooctanosulfónico PFOS CAS 1763-23-1",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,20",
+   "name": "Ácido perfluoroundecanoico (PFUnDA) CAS: 2058-94-8",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,3",
+   "name": "Ácido perfluorononanoico PFNA CAS 375-95-1",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,4",
+   "name": "Ácido perfluorohexanosulfónico (PFHxS) CAS: 355-46-4",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,5",
+   "name": "Ácido perfluorobutanosulfónico (PFBS) CAS: 375-73-5",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,6",
+   "name": "Ácido perfluorobutanoico (PFBA) CAS: 375-22-4",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,8",
+   "name": "Ácido perfluorodecanoico (PFDA) CAS: 335-76-2",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "034,9",
+   "name": "Ácido perfluorododecano sulfónico (PFDoS) CAS: 79780-39-5",
+   "value": 0.0015,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "035",
+   "name": "Suma total Plaguicidas",
+   "value": 0.02,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "036",
+   "name": "Suma 2 Tricloroeteno + Tetracloroeteno",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "036,1",
+   "name": "Tricloroeteno CAS 79-01-6",
+   "value": 0.2,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "036,2",
+   "name": "Tetracloroeteno CAS 127-18-4",
+   "value": 0.2,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "037",
+   "name": "Suma 4 Trihalometanos (THM)",
+   "value": 21.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "037,1",
+   "name": "Bromodiclorometano CAS 75-27-4",
+   "value": 3.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "037,2",
+   "name": "Bromoformo CAS 75-25-2",
+   "value": 9.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "037,3",
+   "name": "Cloroformo CAS 67-66-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "037,4",
+   "name": "Dibromoclorometano CAS 124-48-1",
+   "value": 9.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "038",
+   "name": "Bacterias coliformes",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "039",
+   "name": "Recuento de colonias a 22ºC",
+   "value": 1.0,
+   "unit": "UFC/1 ml",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "040",
+   "name": "Colifagos somáticos",
+   "value": 0.0,
+   "unit": "UFP/100 ml",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "041",
+   "name": "Aluminio",
+   "value": 75.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "042",
+   "name": "Amonio",
+   "value": 0.15,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-13",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "043",
+   "name": "Carbono Orgánico total",
+   "value": 0.8,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "044",
+   "name": "Cloro combinado residual",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "045",
+   "name": "Cloro libre residual",
+   "value": 0.8,
+   "unit": "mg/L",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "046",
+   "name": "Cloruro",
+   "value": 82.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "047",
+   "name": "Conductividad",
+   "value": 1090.0,
+   "unit": "µS/cm a 20ºC",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "048",
+   "name": "Hierro",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "049",
+   "name": "Manganeso",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "050",
+   "name": "Oxidabilidad",
+   "value": 0.5,
+   "unit": "mg O2 /L",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "051",
+   "name": "PH",
+   "value": 7.6,
+   "unit": "Unidades pH",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "052",
+   "name": "Sodio",
+   "value": 45.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "053",
+   "name": "Sulfato",
+   "value": 234.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "054",
+   "name": "Turbidez",
+   "value": 0.3,
+   "unit": "UNF",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "055",
+   "name": "Indice de Langelier",
+   "value": 0.0,
+   "unit": "Unidades pH",
+   "sampled_on": "2026-11-13",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "056",
+   "name": "Color",
+   "value": 4.0,
+   "unit": "mg Pt-Co/L",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "057",
+   "name": "Olor",
+   "value": 0.0,
+   "unit": "In. Dil.",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "058",
+   "name": "Sabor",
+   "value": 0.0,
+   "unit": "In. Dil.",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "059",
+   "name": "Actividad a total",
+   "value": 0.02,
+   "unit": "Bq/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "060",
+   "name": "Actividad b resto",
+   "value": 0.02,
+   "unit": "Bq/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "061",
+   "name": "Radon",
+   "value": 1.0,
+   "unit": "Bq/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "062",
+   "name": "Tritio",
+   "value": 10.0,
+   "unit": "Bq/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "063,1",
+   "name": "Di estimada",
+   "value": 0.1,
+   "unit": "mSv/año",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "064",
+   "name": "Calcio",
+   "value": 120.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "065",
+   "name": "Dureza Total (CaCO3)",
+   "value": 420.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-06-16",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "066",
+   "name": "Magnesio",
+   "value": 36.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-12-14",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "067",
+   "name": "Potasio",
+   "value": 3.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-06-16",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1007",
+   "name": "PLA: A_2,4-D_94-75-7",
+   "value": 0.02,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1015",
+   "name": "PLA: A_Acetamiprid_135410-20-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1017",
+   "name": "PLA: NA_Alaclor_15972-60-8",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1019",
+   "name": "PLA: NA_Aldrin_309-00-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1020",
+   "name": "PLA: NA_Ametrina_834-12-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1025",
+   "name": "MET: AMPA_1066-51-9",
+   "value": 0.03,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1027",
+   "name": "PLA: NA_Atraton_CAS 1610-17-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1028",
+   "name": "PLA: NA_Atrazina_1912-24-9",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1029",
+   "name": "MET: Atrazina desetil o Desetil atrazina_6190-65-4",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1030",
+   "name": "MET: Atrazina desisopropil o desisopropil atrazina_1007-28-9",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1031",
+   "name": "MET: Atrazina-2-hidroxi o Hidroxiatrazina_2163-68-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1035",
+   "name": "PLA: A_Azoxistrobina_131860-33-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1036",
+   "name": "PLA: NA_Benalaxil_71626-11-4",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1043",
+   "name": "PLA: A_Bentazona_25057-89-0",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1049",
+   "name": "PLA: NA_Bromacilo_314-40-9",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1059",
+   "name": "PLA: NA_Cadusafos_95465-99-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1062",
+   "name": "PLA: NA_Carbendazima_10605-21-7",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1067",
+   "name": "PLA: NA_Cianazina_21725-46-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1078",
+   "name": "PLA: A_Cihalotrin lambda _91465-08-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1081",
+   "name": "PLA: A_Cipermetrina_52315-07-8",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1087",
+   "name": "PLA: NA_Ciproconazol_94361-06-5",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1096",
+   "name": "ISO: Clordano cis_5103-71-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1097",
+   "name": "ISO: Clordano trans_5103-74-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1099",
+   "name": "PLA: NA_Clorfenvinfos_470-90-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1105",
+   "name": "PLA: A_Clorotoluron o clortoluron_15545-48-9",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2025-12-01",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1106",
+   "name": "PLA: NA_Clorpirifos (clorpirifos etil)_2921-88-2",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1110",
+   "name": "PLA: NA_Clorprofam_101-21-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2025-12-01",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1120",
+   "name": "MET: DDD, p,p´ (p,p¿-TDE o Rothane)_72-54-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1122",
+   "name": "MET: DDE, p,p´_72-55-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1125",
+   "name": "ISO: DDT, p,p´ (Clofenotane o Diclophane)_50-29-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1135",
+   "name": "PLA: NA_Diazinon_333-41-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1147",
+   "name": "PLA: NA_Dieldrin_60-57-1",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1157",
+   "name": "PLA: NA_Dimetoate o Fosfamidon_60-51-5",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1158",
+   "name": "PLA: NA_Dimetomorf_110488-70-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1159",
+   "name": "ISO: Dimetomorf E_113210-97-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1160",
+   "name": "ISO: Dimetomorf Z_113210-98-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1171",
+   "name": "PLA: NA_Diuron_330-54-1",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1180",
+   "name": "ISO: Endosulfan alfa_959-98-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1181",
+   "name": "ISO: Endosulfan beta_33213-65-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1184",
+   "name": "MET: Endosulfan sulfato_1031-07-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1185",
+   "name": "PLA: NA_Endrin_72-20-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1187",
+   "name": "MET: Endrin cetona_53494-70-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1201",
+   "name": "PLA: NA_Etoprofos (etoprop)_13194-48-4",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1210",
+   "name": "PLA: A_Fenhexamida_126833-17-8",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1211",
+   "name": "PLA: NA_Fenitrotion_122-14-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1227",
+   "name": "PLA: NA_Fipronil_120068-37-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1241",
+   "name": "PLA: A_Fluopicolida_239110-15-7",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1242",
+   "name": "PLA: A_Fluopiran_658066-35-4",
+   "value": 0.02,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1243",
+   "name": "PLA: A_Fluroxipir_69377-81-7",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1244",
+   "name": "PLA: NA_Flusilazol_85509-19-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1258",
+   "name": "PLA: A_Glifosato_1071-83-6",
+   "value": 0.03,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1262",
+   "name": "ISO: HCH alfa o alfa-BHC_319-84-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1263",
+   "name": "ISO: HCH beta o beta-BHC_319-85-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1264",
+   "name": "ISO: HCH delta o delta-BHC_319-86-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1266",
+   "name": "PLA: NA_HCH gamma o LINDANO_58-89-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1268",
+   "name": "PLA: NA_Heptacloro_76-44-8",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1269",
+   "name": "MET: NA_Heptacloro epoxido_1024-57-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1278",
+   "name": "PLA: A_Imazalil_35554-44-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1283",
+   "name": "PLA: NA_Imidacloprid_138261-41-3",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1292",
+   "name": "PLA: A_Iprovalicarb_140923-17-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1297",
+   "name": "PLA: NA_Isoproturon_34123-59-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1301",
+   "name": "PLA: A_Kresoxim metil_143390-89-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1304",
+   "name": "PLA: NA_Linuron_330-55-2",
+   "value": 0.02,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1306",
+   "name": "PLA: A_Malation_121-75-5",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2025-12-01",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1307",
+   "name": "MET: Malation oxon o Malaoxon_1634-78-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1323",
+   "name": "PLA: A_Metalaxil_57837-19-1",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1332",
+   "name": "PLA: NA_Metiocarb_2032-65-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1335",
+   "name": "PLA: NA_Metolacloro_51218-45-2",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1340",
+   "name": "PLA: NA_Metoxiclor (methoxy-DDT or DMDT)_72-43-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1343",
+   "name": "PLA: NA_Metribuzina_21087-64-9",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1347",
+   "name": "PLA: NA_Miclobutanilo_88671-89-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1360",
+   "name": "MET: Nonaclor cis_5103-73-1",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1361",
+   "name": "MET: Nonaclor trans_39765-80-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1364",
+   "name": "PLA: NA_Ometoato_1113-02-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1367",
+   "name": "PLA: NA_Oxamilo_23135-22-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1370",
+   "name": "PLA: A_Oxifluorfen_42874-03-3",
+   "value": 0.001,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1376",
+   "name": "MET: Paration metil oxon (Paraoxon metil)_950-35-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1381",
+   "name": "PLA: A_Penoxsulan_219714-96-2",
+   "value": 0.02,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1385",
+   "name": "PLA: NA_Permetrina_52645-53-1",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1386",
+   "name": "ISO: Permetrina cis_61949-76-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1387",
+   "name": "ISO: Permetrina trans_61949-77-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1395",
+   "name": "PLA: NA_Pirazofos_13457-18-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1399",
+   "name": "PLA: A_Pirimetanil_53112-28-0",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1400",
+   "name": "PLA: A_Pirimicarb_23103-98-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1402",
+   "name": "PLA: A_Pirimifos metil_29232-93-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1410",
+   "name": "PLA: NA_Prometon_1610-18-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1411",
+   "name": "PLA: NA_Prometrina_7287-19-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1418",
+   "name": "PLA: NA_Propazina_139-40-2",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1422",
+   "name": "PLA: A_Propizamida_23950-58-5",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1430",
+   "name": "PLA: NA_Quinoxifeno_124495-18-7",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1438",
+   "name": "PLA: NA_Sebutilazina_7286-69-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1439",
+   "name": "PLA: NA_Secbutemon (Isobumeton)_26259-45-0",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1440",
+   "name": "PLA: NA_Simazina_122-34-9",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1442",
+   "name": "PLA: NA_Simetrina_1014-70-6",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1452",
+   "name": "PLA: A_Tebuconazol_107534-96-3",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1454",
+   "name": "PLA: A_Tebufenpirad_119168-77-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2023-01-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1462",
+   "name": "PLA: NA_Terbumetona_33693-04-8",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1463",
+   "name": "MET: Terbumetona desetil_30125-64-5",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1464",
+   "name": "PLA: A_Terbutilazina_5915-41-3",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1466",
+   "name": "MET: Terbutilazina desetil o Desetil terbutilazina_30125-63-4",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1467",
+   "name": "PLA: NA_Terbutrina_886-50-0",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1469",
+   "name": "PLA: A_Tetraconazol_112281-77-3",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1472",
+   "name": "PLA: A_Tiabendazol_148-79-8",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2025-12-01",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1473",
+   "name": "PLA: NA_Tiacloprid_111988-49-9",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2025-12-01",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1493",
+   "name": "PLA: NA_Trietazina (Chlortriazine)_1912-26-1",
+   "value": 0.01,
+   "unit": "µg/L",
+   "sampled_on": "2024-04-11",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1592",
+   "name": "MET: Espirotetramato ketohidroxi_1172134-11-0",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "1609",
+   "name": "PLA: A_Flupiradifurona_951659-40-8",
+   "value": 0.0045,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-02",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  },
+  {
+   "code": "700",
+   "name": "Actividad beta total",
+   "value": 0.0,
+   "unit": "Bq/L",
+   "sampled_on": "2016-12-05",
+   "laboratory": "GLOBAL OMNIUM SERVICIOS (GAMASER)"
+  }
+ ]
+}

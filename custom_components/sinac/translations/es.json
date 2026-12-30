@@ -1,0 +1,1049 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "¿Dónde está la vivienda?",
+        "description": "Los datos son los análisis oficiales que publica SINAC, del Ministerio de Sanidad. Esta integración no es oficial y **no es un sistema de alertas sanitarias**: muchos análisis se publican semanas después de la toma.",
+        "data": {
+          "community": "Comunidad autónoma"
+        }
+      },
+      "basque_country": {
+        "title": "Datos con retraso en el País Vasco",
+        "description": "El País Vasco tiene su propio sistema (EKUIS) y sus análisis llegan a SINAC con mucho retraso: en la red que hemos comprobado, cerca de un año. Verás los últimos publicados, con su fecha, y algunos valores pueden faltar por ser demasiado antiguos."
+      },
+      "province": {
+        "title": "Provincia",
+        "data": {
+          "province": "Provincia"
+        }
+      },
+      "municipality": {
+        "title": "Municipio",
+        "data": {
+          "municipality": "Municipio"
+        }
+      },
+      "network": {
+        "title": "Red de agua de {municipality}",
+        "description": "Elige la que lleve el nombre de tu localidad o barrio. Las de clubes, hospitales o urbanizaciones solo sirven a ese sitio. Si dudas, pregunta a tu ayuntamiento o a tu compañía de agua. Podrás cambiarla después en **Reconfigurar**.",
+        "data": {
+          "network": "Red de distribución"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "SINAC no responde ahora mismo. Inténtalo de nuevo en unos minutos.",
+      "choose_one": "Elige una opción de la lista.",
+      "no_networks": "SINAC no tiene ninguna red en este municipio. Prueba con otro.",
+      "website_changed": "SINAC ha respondido con una página que la integración no entiende. Comprueba si hay una versión nueva."
+    },
+    "abort": {
+      "already_configured": "Esta red ya está configurada."
+    },
+    "create_entry": {
+      "default": "SINAC puede tardar varios minutos en dar los primeros datos. Hasta entonces verás los sensores como desconocidos."
+    }
+  },
+  "device": {
+    "network": {
+      "name": "Agua de {municipality}"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "recommendation": {
+        "name": "Recomendación sanitaria",
+        "state": {
+          "on": "Hay recomendación",
+          "off": "Sin recomendación"
+        },
+        "state_attributes": {
+          "official_text": {
+            "name": "Texto oficial"
+          },
+          "incidents": {
+            "name": "Incidencias"
+          }
+        }
+      }
+    },
+    "sensor": {
+      "latest_analysis": {
+        "name": "Último análisis",
+        "state": {
+          "fit": "Apta",
+          "unfit": "No apta",
+          "other": "Otra calificación"
+        },
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "analysis_type": {
+            "name": "Tipo de análisis",
+            "state": {
+              "control": "Control",
+              "complete": "Completo",
+              "radioactivity": "Radiactividad",
+              "surveillance": "Vigilancia sanitaria"
+            }
+          },
+          "sampling_point": {
+            "name": "Punto de muestreo"
+          },
+          "official_text": {
+            "name": "Texto oficial"
+          }
+        }
+      },
+      "latest_analysis_date": {
+        "name": "Fecha del último análisis"
+      },
+      "localities": {
+        "name": "Localidades abastecidas",
+        "state_attributes": {
+          "localities": {
+            "name": "Localidades"
+          }
+        }
+      },
+      "last_check": {
+        "name": "Última consulta a SINAC"
+      },
+      "operator": {
+        "name": "Gestor"
+      },
+      "origin": {
+        "name": "Origen del agua"
+      },
+      "escherichia_coli": {
+        "name": "Escherichia coli",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "enterococcus": {
+        "name": "Enterococo",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "clostridium_perfringens": {
+        "name": "Clostridium perfringens",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "legionella": {
+        "name": "Legionella",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "acrylamide": {
+        "name": "Acrilamida",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "antimony": {
+        "name": "Antimonio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "arsenic": {
+        "name": "Arsénico",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "benzene": {
+        "name": "Benceno",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "benzo_a_pyrene": {
+        "name": "Benzo(a)pireno",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "bisphenol_a": {
+        "name": "Bisfenol A",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "boron": {
+        "name": "Boro",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "bromate": {
+        "name": "Bromato",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "cadmium": {
+        "name": "Cadmio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "cyanide": {
+        "name": "Cianuro",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "chlorate": {
+        "name": "Clorato",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "chlorite": {
+        "name": "Clorito",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "vinyl_chloride": {
+        "name": "Cloruro de vinilo",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "copper": {
+        "name": "Cobre",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "chromium": {
+        "name": "Cromo total",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "dichloroethane": {
+        "name": "1,2-Dicloroetano",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "epichlorohydrin": {
+        "name": "Epiclorhidrina",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "fluoride": {
+        "name": "Fluoruro",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "mercury": {
+        "name": "Mercurio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "microcystin_lr": {
+        "name": "Microcistina LR",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "nickel": {
+        "name": "Níquel",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "nitrate": {
+        "name": "Nitrato",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "nitrite": {
+        "name": "Nitrito",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "lead": {
+        "name": "Plomo",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "selenium": {
+        "name": "Selenio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "uranium": {
+        "name": "Uranio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "haloacetic_acids": {
+        "name": "Ácidos haloacéticos",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "polycyclic_aromatic_hydrocarbons": {
+        "name": "Hidrocarburos policíclicos aromáticos",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "pfas": {
+        "name": "Suma de PFAS",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "pesticides": {
+        "name": "Suma de plaguicidas",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "trichloroethene_tetrachloroethene": {
+        "name": "Tricloroeteno y tetracloroeteno",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "trihalomethanes": {
+        "name": "Trihalometanos",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "coliform_bacteria": {
+        "name": "Bacterias coliformes",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "colony_count": {
+        "name": "Recuento de colonias a 22 °C",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "somatic_coliphages": {
+        "name": "Colifagos somáticos",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "aluminium": {
+        "name": "Aluminio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "ammonium": {
+        "name": "Amonio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "total_organic_carbon": {
+        "name": "Carbono orgánico total",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "combined_chlorine": {
+        "name": "Cloro combinado",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "free_chlorine": {
+        "name": "Cloro libre",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "chloride": {
+        "name": "Cloruro",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "conductivity": {
+        "name": "Conductividad",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "iron": {
+        "name": "Hierro",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "manganese": {
+        "name": "Manganeso",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "oxidisability": {
+        "name": "Oxidabilidad",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "ph": {
+        "name": "pH",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_minimum": {
+            "name": "Mínimo legal"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "sodium": {
+        "name": "Sodio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "sulfate": {
+        "name": "Sulfato",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "turbidity": {
+        "name": "Turbidez",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "langelier_index": {
+        "name": "Índice de Langelier",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_minimum": {
+            "name": "Mínimo legal"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "colour": {
+        "name": "Color",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "odour": {
+        "name": "Olor",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "taste": {
+        "name": "Sabor",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "gross_alpha": {
+        "name": "Actividad alfa total",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "residual_beta": {
+        "name": "Actividad beta resto",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "radon": {
+        "name": "Radón",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "tritium": {
+        "name": "Tritio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "indicative_dose": {
+        "name": "Dosis indicativa",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          },
+          "legal_limit": {
+            "name": "Límite legal"
+          }
+        }
+      },
+      "calcium": {
+        "name": "Calcio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "hardness": {
+        "name": "Dureza",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "magnesium": {
+        "name": "Magnesio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "potassium": {
+        "name": "Potasio",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "hardness_french": {
+        "name": "Dureza (grados franceses)",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      },
+      "hardness_german": {
+        "name": "Dureza (grados alemanes)",
+        "state_attributes": {
+          "sampled_on": {
+            "name": "Fecha de la muestra"
+          },
+          "laboratory": {
+            "name": "Laboratorio"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "No se han podido leer los datos de SINAC: {error}"
+    }
+  },
+  "issues": {
+    "network_gone": {
+      "title": "La red de agua ya no existe en SINAC",
+      "description": "SINAC ya no tiene la red de **{title}** en la lista de su municipio. Puede que la hayan sustituido por otra.\n\nEn **Ajustes → Dispositivos y servicios → Calidad del agua (SINAC)**, abre el menú de la entrada, pulsa **Reconfigurar** y elige tu red de nuevo. No perderás las entidades."
+    },
+    "no_analyses": {
+      "title": "Tu red no publica análisis en SINAC",
+      "description": "SINAC responde, pero no tiene ningún análisis de **{title}**. Comprueba en **Reconfigurar** que has elegido la red correcta. Si lo es, pregunta a tu ayuntamiento o compañía de agua dónde publican los análisis."
+    },
+    "not_responding": {
+      "title": "SINAC lleva dos semanas sin responder",
+      "description": "No se han podido actualizar los datos de **{title}** en los últimos 14 días. Se conservan los últimos análisis, con su fecha. La integración sigue intentándolo y este aviso desaparecerá solo."
+    },
+    "website_changed": {
+      "title": "SINAC ha cambiado su web",
+      "description": "La página de **{title}** ya no tiene la forma que espera la integración. Se conservan los últimos análisis, con su fecha. Comprueba si hay una versión nueva de la integración."
+    }
+  }
+}

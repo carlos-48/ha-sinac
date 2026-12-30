@@ -1,0 +1,1299 @@
+{
+ "network_id": 4118,
+ "name": "REKALDE-CENTRO-CASCO VIEJO",
+ "operator": "EKUIS: SISTEMA DE INFORMACIÓN DE AGUAS DE CONSUMO DE LA CAPV",
+ "supplies": [
+  {
+   "locality": "BILBAO",
+   "population": 14039,
+   "percentage": 4.0
+  }
+ ],
+ "origins": [
+  "Río/Embalse/Canal (4)",
+  "Manantial (2)"
+ ],
+ "treatments": [
+  {
+   "name": "TRATAMIENTO - 1",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 2",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 3",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 4",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 5",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 6",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 7",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 8",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 9",
+   "processes": []
+  },
+  {
+   "name": "TRATAMIENTO - 10",
+   "processes": []
+  }
+ ],
+ "recommendation": null,
+ "incidents": null,
+ "bulletins": [
+  {
+   "id": 18748025,
+   "kind": "control",
+   "sampled_on": "2025-12-02",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18785241,
+   "kind": "control",
+   "sampled_on": "2025-10-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18785152,
+   "kind": "control",
+   "sampled_on": "2025-07-23",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784884,
+   "kind": "control",
+   "sampled_on": "2025-06-20",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784880,
+   "kind": "control",
+   "sampled_on": "2025-06-11",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784887,
+   "kind": "control",
+   "sampled_on": "2025-05-20",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784894,
+   "kind": "control",
+   "sampled_on": "2025-05-20",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18784890,
+   "kind": "control",
+   "sampled_on": "2025-05-06",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18748285,
+   "kind": "control",
+   "sampled_on": "2025-04-22",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 18748286,
+   "kind": "control",
+   "sampled_on": "2025-04-22",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 15764874,
+   "kind": "complete",
+   "sampled_on": "2024-06-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 15761663,
+   "kind": "complete",
+   "sampled_on": "2024-05-07",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 15742766,
+   "kind": "complete",
+   "sampled_on": "2024-04-16",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 15761178,
+   "kind": "complete",
+   "sampled_on": "2024-04-16",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 15751301,
+   "kind": "complete",
+   "sampled_on": "2024-03-26",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 15679955,
+   "kind": "complete",
+   "sampled_on": "2024-03-12",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 13632429,
+   "kind": "complete",
+   "sampled_on": "2023-07-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 13599595,
+   "kind": "complete",
+   "sampled_on": "2023-05-30",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 13599598,
+   "kind": "complete",
+   "sampled_on": "2023-05-30",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 13599632,
+   "kind": "complete",
+   "sampled_on": "2023-04-24",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 10315654,
+   "kind": "surveillance",
+   "sampled_on": "2020-04-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  }
+ ],
+ "parameters": [
+  {
+   "code": "001",
+   "name": "Escherichia coli",
+   "value": 0.0,
+   "unit": "NMP/100ml",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "002",
+   "name": "Enterococo",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "003",
+   "name": "Clostridium perfringens (incluidas las esporas)",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "005",
+   "name": "Acrilamida (CAS 79-06-01)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "006",
+   "name": "Antimonio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "007",
+   "name": "Arsénico",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "008",
+   "name": "Benceno (CAS 71-43-2)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "009",
+   "name": "Benzo(a)pireno (CAS 50-32-8)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "010",
+   "name": "Bisfenol a (CAS 80-05-7)",
+   "value": 0.1,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "011",
+   "name": "Boro",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "012",
+   "name": "Bromato",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "013",
+   "name": "Cadmio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "014",
+   "name": "Cianuro total",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "015",
+   "name": "Clorato",
+   "value": 0.04,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "016",
+   "name": "Clorito",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "017",
+   "name": "Cloruro de Vinilo (CAS 75-01-4)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "018",
+   "name": "Cobre",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2024-10-17",
+   "laboratory": "LABAQUA ALICANTE"
+  },
+  {
+   "code": "019",
+   "name": "Cromo total",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-07-11",
+   "laboratory": "LABAQUA ALICANTE"
+  },
+  {
+   "code": "020",
+   "name": "1,2-Dicloroetano (CAS 107-06-2)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "021",
+   "name": "Epiclorhidrina (CAS 106-89-8)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "022",
+   "name": "Fluoruro",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "023",
+   "name": "Mercurio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "025",
+   "name": "Níquel",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-10-17",
+   "laboratory": "LABAQUA ALICANTE"
+  },
+  {
+   "code": "026",
+   "name": "Nitrato",
+   "value": 3.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "027",
+   "name": "Nitritos",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2023-04-24",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "029",
+   "name": "Plomo",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-10-17",
+   "laboratory": "LABAQUA ALICANTE"
+  },
+  {
+   "code": "030",
+   "name": "Selenio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "031",
+   "name": "Uranio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "032",
+   "name": "Suma 5 AHAs",
+   "value": 56.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "032,1",
+   "name": "Ácido monocloroacético CAS 79-11-8",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "032,2",
+   "name": "Ácido dicloroacético CAS 79-43-6",
+   "value": 22.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "032,3",
+   "name": "Ácido tricloroacético CAS 76-03-9",
+   "value": 32.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "032,4",
+   "name": "Ácido monobromoacético CAS 79-08-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "032,5",
+   "name": "Ácido dibromoacético CAS 631-64-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "033",
+   "name": "Suma 4 Hidrocarburos Policíclicos Aromáticos (HPA)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034",
+   "name": "Suma 20 PFAs",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,1",
+   "name": "Ácido perfluorooctanoico PFOA CAS 335-67-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,10",
+   "name": "Ácido perfluorododecanoico (PFDoDA) CAS: 307-55-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,11",
+   "name": "Ácido perfluoroheptano sulfónico (PFHpS) CAS: 375-92-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,12",
+   "name": "Ácido perfluoroheptanoico (PFHpA) CAS: 375-85-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,13",
+   "name": "Ácido perfluorohexanoico (PFHxA) CAS: 307-24-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,14",
+   "name": "Ácido perfluorononanosulfónico (PFNS) CAS: 68259-12-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,15",
+   "name": "Ácido perfluoropentanosulfónico (PFPeS) CAS: 2706-91-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,16",
+   "name": "Ácido perfluoropentanoico (PFPeA) CAS: 2706-90-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,17",
+   "name": "Ácido perfluorotridecano sulfónico (PFTris) CAS: -",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,18",
+   "name": "Ácido perfluorotridecanoico (PFTrDA) CAS: 72629-94-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,19",
+   "name": "Ácido perfluoroundecano sulfónico (PFUnS) CAS: 749786-16-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,2",
+   "name": "Ácido perfluorooctanosulfónico PFOS CAS 1763-23-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,20",
+   "name": "Ácido perfluoroundecanoico (PFUnDA) CAS: 2058-94-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,3",
+   "name": "Ácido perfluorononanoico PFNA CAS 375-95-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,4",
+   "name": "Ácido perfluorohexanosulfónico (PFHxS) CAS: 355-46-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,5",
+   "name": "Ácido perfluorobutanosulfónico (PFBS) CAS: 375-73-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,6",
+   "name": "Ácido perfluorobutanoico (PFBA) CAS: 375-22-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,8",
+   "name": "Ácido perfluorodecanoico (PFDA) CAS: 335-76-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "034,9",
+   "name": "Ácido perfluorododecano sulfónico (PFDoS) CAS: 79780-39-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "035",
+   "name": "Suma total Plaguicidas",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "036",
+   "name": "Suma 2 Tricloroeteno + Tetracloroeteno",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "036,1",
+   "name": "Tricloroeteno CAS 79-01-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "036,2",
+   "name": "Tetracloroeteno CAS 127-18-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "037",
+   "name": "Suma 4 Trihalometanos (THM)",
+   "value": 87.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "037,1",
+   "name": "Bromodiclorometano CAS 75-27-4",
+   "value": 12.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "037,2",
+   "name": "Bromoformo CAS 75-25-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "037,3",
+   "name": "Cloroformo CAS 67-66-3",
+   "value": 74.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "037,4",
+   "name": "Dibromoclorometano CAS 124-48-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2014-02-19",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE GIPUZKOA"
+  },
+  {
+   "code": "038",
+   "name": "Bacterias coliformes",
+   "value": 0.0,
+   "unit": "NMP/100ml",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "039",
+   "name": "Recuento de colonias a 22ºC",
+   "value": 0.0,
+   "unit": "UFC/1 ml",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "040",
+   "name": "Colifagos somáticos",
+   "value": 0.0,
+   "unit": "UFP/100 ml",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "041",
+   "name": "Aluminio",
+   "value": 46.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "042",
+   "name": "Amonio",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "043",
+   "name": "Carbono Orgánico total",
+   "value": 3.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "044",
+   "name": "Cloro combinado residual",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "045",
+   "name": "Cloro libre residual",
+   "value": 0.4,
+   "unit": "mg/L",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "046",
+   "name": "Cloruro",
+   "value": 12.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "047",
+   "name": "Conductividad",
+   "value": 211.0,
+   "unit": "µS/cm a 20ºC",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "048",
+   "name": "Hierro",
+   "value": 32.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-10-17",
+   "laboratory": "LABAQUA ALICANTE"
+  },
+  {
+   "code": "049",
+   "name": "Manganeso",
+   "value": 2.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "050",
+   "name": "Oxidabilidad",
+   "value": 1.0,
+   "unit": "mg O2 /L",
+   "sampled_on": "2023-04-24",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "051",
+   "name": "PH",
+   "value": 8.0,
+   "unit": "Unidades pH",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "052",
+   "name": "Sodio",
+   "value": 8.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "053",
+   "name": "Sulfato",
+   "value": 17.0,
+   "unit": "mg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "054",
+   "name": "Turbidez",
+   "value": 0.3,
+   "unit": "UNF",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "055",
+   "name": "Indice de Langelier",
+   "value": -0.1,
+   "unit": "Unidades pH",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "056",
+   "name": "Color",
+   "value": 0.0,
+   "unit": "mg Pt-Co/L",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "057",
+   "name": "Olor",
+   "value": 1.0,
+   "unit": "In. Dil.",
+   "sampled_on": "2025-12-02",
+   "laboratory": "LABORATORIO MUNICIPAL DE BILBAO"
+  },
+  {
+   "code": "058",
+   "name": "Sabor",
+   "value": 0.0,
+   "unit": "In. Dil.",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "064",
+   "name": "Calcio",
+   "value": 21.0,
+   "unit": "mg/L",
+   "sampled_on": "2023-04-24",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "065",
+   "name": "Dureza Total (CaCO3)",
+   "value": 59.0,
+   "unit": "mg/L",
+   "sampled_on": "2023-04-24",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "066",
+   "name": "Magnesio",
+   "value": 2.0,
+   "unit": "mg/L",
+   "sampled_on": "2023-04-24",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "067",
+   "name": "Potasio",
+   "value": 1.0,
+   "unit": "mg/L",
+   "sampled_on": "2023-04-24",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1006",
+   "name": "PLA: NA_2,4,5-T (2,4,5-Triclorofenoxiacetico)_93-76-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2015-06-01",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1007",
+   "name": "PLA: A_2,4-D_94-75-7",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2015-06-01",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1019",
+   "name": "PLA: NA_Aldrin_309-00-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1020",
+   "name": "PLA: NA_Ametrina_834-12-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1028",
+   "name": "PLA: NA_Atrazina_1912-24-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1033",
+   "name": "PLA: NA_Azinfos etil_2642-71-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1034",
+   "name": "PLA: NA_Azinfos metil_86-50-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1067",
+   "name": "PLA: NA_Cianazina_21725-46-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1099",
+   "name": "PLA: NA_Clorfenvinfos_470-90-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1107",
+   "name": "PLA: NA_Clorpirifos metil_5598-13-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1120",
+   "name": "MET: DDD, p,p´ (p,p¿-TDE o Rothane)_72-54-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1122",
+   "name": "MET: DDE, p,p´_72-55-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1125",
+   "name": "ISO: DDT, p,p´ (Clofenotane o Diclophane)_50-29-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1135",
+   "name": "PLA: NA_Diazinon_333-41-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1147",
+   "name": "PLA: NA_Dieldrin_60-57-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1170",
+   "name": "PLA: NA_Disulfoton (Thiodemeton)_298-04-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1180",
+   "name": "ISO: Endosulfan alfa_959-98-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1181",
+   "name": "ISO: Endosulfan beta_33213-65-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1185",
+   "name": "PLA: NA_Endrin_72-20-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1198",
+   "name": "PLA: NA_Etion_563-12-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1211",
+   "name": "PLA: NA_Fenitrotion_122-14-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1223",
+   "name": "PLA: NA_Fention (MPP o mercaptophos)_55-38-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1232",
+   "name": "PLA: NA_Fluazifop butilo_69806-50-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2015-06-01",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1249",
+   "name": "PLA: NA_Fonofos (Dyfonate)_944-22-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1254",
+   "name": "PLA: NA_Fosalone_2310-17-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1258",
+   "name": "PLA: A_Glifosato_1071-83-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2015-06-01",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1262",
+   "name": "ISO: HCH alfa o alfa-BHC_319-84-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1263",
+   "name": "ISO: HCH beta o beta-BHC_319-85-7",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1264",
+   "name": "ISO: HCH delta o delta-BHC_319-86-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1266",
+   "name": "PLA: NA_HCH gamma o LINDANO_58-89-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1268",
+   "name": "PLA: NA_Heptacloro_76-44-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1269",
+   "name": "MET: NA_Heptacloro epoxido_1024-57-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1272",
+   "name": "PLA: NA_Hexaclorobenceno o HCB_118-74-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1306",
+   "name": "PLA: A_Malation_121-75-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1311",
+   "name": "PLA: A_MCPA_ 94-74-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2015-06-01",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1314",
+   "name": "PLA: NA_Mecoprop (MCPP)_7085-19-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2015-06-01",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1331",
+   "name": "PLA: NA_Metidation_950-37-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1340",
+   "name": "PLA: NA_Metoxiclor (methoxy-DDT or DMDT)_72-43-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1343",
+   "name": "PLA: NA_Metribuzina_21087-64-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1374",
+   "name": "PLA: NA_Paration etil (paration)_56-38-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1375",
+   "name": "PLA: NA_Paration metil_298-00-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1400",
+   "name": "PLA: A_Pirimicarb_23103-98-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2016-11-28",
+   "laboratory": "LABORATORIO DE SALUD PÚBLICA DE BIZKAIA"
+  },
+  {
+   "code": "1411",
+   "name": "PLA: NA_Prometrina_7287-19-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1440",
+   "name": "PLA: NA_Simazina_122-34-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1464",
+   "name": "PLA: A_Terbutilazina_5915-41-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1467",
+   "name": "PLA: NA_Terbutrina_886-50-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  },
+  {
+   "code": "1497",
+   "name": "PLA: NA_Trifluralina_1582-09-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2024-06-04",
+   "laboratory": "URIKER,S.L."
+  }
+ ]
+}

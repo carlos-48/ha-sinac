@@ -1,0 +1,26 @@
+{
+  "domain": "sinac",
+  "name": "Calidad del agua (SINAC)",
+  "categories": [
+    "water",
+    "local_services"
+  ],
+  "codeowners": [
+    "@carlos-48"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "cloud"
+  ],
+  "documentation": "https://github.com/carlos-48/ha-sinac",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/carlos-48/ha-sinac/issues",
+  "loggers": [
+    "sinac"
+  ],
+  "requirements": [
+    "sinac-py==2026.12.0"
+  ],
+  "version": "2026.12.0"
+}

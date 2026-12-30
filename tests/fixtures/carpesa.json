@@ -1,0 +1,1240 @@
+{
+ "network_id": 9492,
+ "name": "RED CLUB VALENCIANO DE NATACIÓN - CARPESA (VALENCIA)",
+ "operator": "CLUB VALENCIANO DE NATACIÓN",
+ "supplies": [
+  {
+   "locality": "*DISEMINADO* CARPESA",
+   "population": 0,
+   "percentage": 0.0
+  }
+ ],
+ "origins": [
+  "Pozo Entubado (1)"
+ ],
+ "treatments": [],
+ "recommendation": "AGUA NO APTA PARA EL CONSUMO, con restricción de uso para bebida por lactantes, mujeres embarazadas y preparados alimenticios para lactantes, pudiendose utilizar para cualquier otro uso",
+ "incidents": null,
+ "bulletins": [
+  {
+   "id": 18160219,
+   "kind": "control",
+   "sampled_on": "2026-05-07",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 16923503,
+   "kind": "control",
+   "sampled_on": "2025-10-01",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 16844979,
+   "kind": "control",
+   "sampled_on": "2025-08-04",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 16399970,
+   "kind": "control",
+   "sampled_on": "2025-03-27",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 14663358,
+   "kind": "control",
+   "sampled_on": "2024-05-24",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 14662640,
+   "kind": "control",
+   "sampled_on": "2024-04-30",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 14662421,
+   "kind": "control",
+   "sampled_on": "2024-03-28",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 14657848,
+   "kind": "control",
+   "sampled_on": "2024-02-14",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 14657272,
+   "kind": "control",
+   "sampled_on": "2024-01-09",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 13553401,
+   "kind": "control",
+   "sampled_on": "2023-11-08",
+   "rating": "fit",
+   "rating_text": "AGUA APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 19071416,
+   "kind": "complete",
+   "sampled_on": "2026-11-03",
+   "rating": "unfit",
+   "rating_text": "AGUA NO APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 14657667,
+   "kind": "complete",
+   "sampled_on": "2024-01-08",
+   "rating": "unfit",
+   "rating_text": "AGUA NO APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 10370011,
+   "kind": "complete",
+   "sampled_on": "2020-07-08",
+   "rating": "unfit",
+   "rating_text": "AGUA NO APTA PARA EL CONSUMO"
+  },
+  {
+   "id": 10252033,
+   "kind": "complete",
+   "sampled_on": "2020-01-08",
+   "rating": "unfit",
+   "rating_text": "AGUA NO APTA PARA EL CONSUMO"
+  }
+ ],
+ "parameters": [
+  {
+   "code": "001",
+   "name": "Escherichia coli",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "002",
+   "name": "Enterococo",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "003",
+   "name": "Clostridium perfringens (incluidas las esporas)",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "005",
+   "name": "Acrilamida (CAS 79-06-01)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "006",
+   "name": "Antimonio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "007",
+   "name": "Arsénico",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "008",
+   "name": "Benceno (CAS 71-43-2)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "009",
+   "name": "Benzo(a)pireno (CAS 50-32-8)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "010",
+   "name": "Bisfenol a (CAS 80-05-7)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "011",
+   "name": "Boro",
+   "value": 0.2,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "012",
+   "name": "Bromato",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "013",
+   "name": "Cadmio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "014",
+   "name": "Cianuro total",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "015",
+   "name": "Clorato",
+   "value": 0.3,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "016",
+   "name": "Clorito",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "017",
+   "name": "Cloruro de Vinilo (CAS 75-01-4)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "018",
+   "name": "Cobre",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "019",
+   "name": "Cromo total",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "020",
+   "name": "1,2-Dicloroetano (CAS 107-06-2)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "021",
+   "name": "Epiclorhidrina (CAS 106-89-8)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "022",
+   "name": "Fluoruro",
+   "value": 0.3,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "023",
+   "name": "Mercurio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "025",
+   "name": "Níquel",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "026",
+   "name": "Nitrato",
+   "value": 67.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "027",
+   "name": "Nitritos",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "029",
+   "name": "Plomo",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "030",
+   "name": "Selenio",
+   "value": 1.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "031",
+   "name": "Uranio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "032",
+   "name": "Suma 5 AHAs",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "032,1",
+   "name": "Ácido monocloroacético CAS 79-11-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "032,2",
+   "name": "Ácido dicloroacético CAS 79-43-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "032,3",
+   "name": "Ácido tricloroacético CAS 76-03-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "032,4",
+   "name": "Ácido monobromoacético CAS 79-08-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "032,5",
+   "name": "Ácido dibromoacético CAS 631-64-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "033",
+   "name": "Suma 4 Hidrocarburos Policíclicos Aromáticos (HPA)",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "033,1",
+   "name": "Benzo(b)fluoranteno CAS 205-99-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "033,2",
+   "name": "Benzo(ghi)perileno CAS 191-24-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "033,3",
+   "name": "Benzo(k)fluoranteno CAS 207-08-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "033,4",
+   "name": "Indeno(1,2,3-cd)pireno CAS 193-39-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034",
+   "name": "Suma 20 PFAs",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,1",
+   "name": "Ácido perfluorooctanoico PFOA CAS 335-67-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,10",
+   "name": "Ácido perfluorododecanoico (PFDoDA) CAS: 307-55-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,11",
+   "name": "Ácido perfluoroheptano sulfónico (PFHpS) CAS: 375-92-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,12",
+   "name": "Ácido perfluoroheptanoico (PFHpA) CAS: 375-85-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,13",
+   "name": "Ácido perfluorohexanoico (PFHxA) CAS: 307-24-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,14",
+   "name": "Ácido perfluorononanosulfónico (PFNS) CAS: 68259-12-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,15",
+   "name": "Ácido perfluoropentanosulfónico (PFPeS) CAS: 2706-91-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,16",
+   "name": "Ácido perfluoropentanoico (PFPeA) CAS: 2706-90-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,17",
+   "name": "Ácido perfluorotridecano sulfónico (PFTris) CAS: -",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,18",
+   "name": "Ácido perfluorotridecanoico (PFTrDA) CAS: 72629-94-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,19",
+   "name": "Ácido perfluoroundecano sulfónico (PFUnS) CAS: 749786-16-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,2",
+   "name": "Ácido perfluorooctanosulfónico PFOS CAS 1763-23-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,20",
+   "name": "Ácido perfluoroundecanoico (PFUnDA) CAS: 2058-94-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,3",
+   "name": "Ácido perfluorononanoico PFNA CAS 375-95-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,4",
+   "name": "Ácido perfluorohexanosulfónico (PFHxS) CAS: 355-46-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,5",
+   "name": "Ácido perfluorobutanosulfónico (PFBS) CAS: 375-73-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,6",
+   "name": "Ácido perfluorobutanoico (PFBA) CAS: 375-22-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,8",
+   "name": "Ácido perfluorodecanoico (PFDA) CAS: 335-76-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "034,9",
+   "name": "Ácido perfluorododecano sulfónico (PFDoS) CAS: 79780-39-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "035",
+   "name": "Suma total Plaguicidas",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "036",
+   "name": "Suma 2 Tricloroeteno + Tetracloroeteno",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "036,1",
+   "name": "Tricloroeteno CAS 79-01-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "036,2",
+   "name": "Tetracloroeteno CAS 127-18-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "037",
+   "name": "Suma 4 Trihalometanos (THM)",
+   "value": 14.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "037,1",
+   "name": "Bromodiclorometano CAS 75-27-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "037,2",
+   "name": "Bromoformo CAS 75-25-2",
+   "value": 11.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "037,3",
+   "name": "Cloroformo CAS 67-66-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "037,4",
+   "name": "Dibromoclorometano CAS 124-48-1",
+   "value": 4.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "038",
+   "name": "Bacterias coliformes",
+   "value": 0.0,
+   "unit": "UFC/100 ml",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "039",
+   "name": "Recuento de colonias a 22ºC",
+   "value": 327.0,
+   "unit": "UFC/1 ml",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "040",
+   "name": "Colifagos somáticos",
+   "value": 0.0,
+   "unit": "UFP/100 ml",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "041",
+   "name": "Aluminio",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "042",
+   "name": "Amonio",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "043",
+   "name": "Carbono Orgánico total",
+   "value": 0.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "044",
+   "name": "Cloro combinado residual",
+   "value": 0.1,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "045",
+   "name": "Cloro libre residual",
+   "value": 0.6,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "046",
+   "name": "Cloruro",
+   "value": 429.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "047",
+   "name": "Conductividad",
+   "value": 1860.0,
+   "unit": "µS/cm a 20ºC",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "048",
+   "name": "Hierro",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "049",
+   "name": "Manganeso",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "050",
+   "name": "Oxidabilidad",
+   "value": 0.0,
+   "unit": "mg O2 /L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "051",
+   "name": "PH",
+   "value": 7.3,
+   "unit": "Unidades pH",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "052",
+   "name": "Sodio",
+   "value": 129.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "053",
+   "name": "Sulfato",
+   "value": 94.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "054",
+   "name": "Turbidez",
+   "value": 0.0,
+   "unit": "UNF",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "055",
+   "name": "Indice de Langelier",
+   "value": 0.3,
+   "unit": "Unidades pH",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "056",
+   "name": "Color",
+   "value": 0.0,
+   "unit": "mg Pt-Co/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "057",
+   "name": "Olor",
+   "value": 1.0,
+   "unit": "In. Dil.",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "058",
+   "name": "Sabor",
+   "value": 1.0,
+   "unit": "In. Dil.",
+   "sampled_on": "2026-05-07",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "064",
+   "name": "Calcio",
+   "value": 261.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "065",
+   "name": "Dureza Total (CaCO3)",
+   "value": 943.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-09-11",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "066",
+   "name": "Magnesio",
+   "value": 50.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-09-11",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "067",
+   "name": "Potasio",
+   "value": 5.0,
+   "unit": "mg/L",
+   "sampled_on": "2026-09-11",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "068",
+   "name": "OBSERVACIÓN: 17ß-Estradiol CAS 50-28-2",
+   "value": 0.0,
+   "unit": "ng/L",
+   "sampled_on": "2026-07-08",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "069",
+   "name": "OBSERVACIÓN: Nonilfenol CAS 84852-15-3",
+   "value": 0.0,
+   "unit": "ng/L",
+   "sampled_on": "2026-07-08",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "070",
+   "name": "OBSERVACIÓN: Azitromicina CAS 83905-01-5",
+   "value": 0.0,
+   "unit": "ng/L",
+   "sampled_on": "2026-07-08",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "071",
+   "name": "OBSERVACIÓN: Diclofenaco CAS 15307-86-5",
+   "value": 0.0,
+   "unit": "ng/L",
+   "sampled_on": "2026-07-08",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1007",
+   "name": "PLA: A_2,4-D_94-75-7",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1017",
+   "name": "PLA: NA_Alaclor_15972-60-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1025",
+   "name": "MET: AMPA_1066-51-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1028",
+   "name": "PLA: NA_Atrazina_1912-24-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1029",
+   "name": "MET: Atrazina desetil o Desetil atrazina_6190-65-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1030",
+   "name": "MET: Atrazina desisopropil o desisopropil atrazina_1007-28-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1043",
+   "name": "PLA: A_Bentazona_25057-89-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1048",
+   "name": "PLA: A_Boscalida_188425-85-6",
+   "value": 0.02,
+   "unit": "µg/L",
+   "sampled_on": "2026-09-11",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1049",
+   "name": "PLA: NA_Bromacilo_314-40-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1062",
+   "name": "PLA: NA_Carbendazima_10605-21-7",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1081",
+   "name": "PLA: A_Cipermetrina_52315-07-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1087",
+   "name": "PLA: NA_Ciproconazol_94361-06-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1105",
+   "name": "PLA: A_Clorotoluron o clortoluron_15545-48-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1106",
+   "name": "PLA: NA_Clorpirifos (clorpirifos etil)_2921-88-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1110",
+   "name": "PLA: NA_Clorprofam_101-21-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1135",
+   "name": "PLA: NA_Diazinon_333-41-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1157",
+   "name": "PLA: NA_Dimetoate o Fosfamidon_60-51-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1158",
+   "name": "PLA: NA_Dimetomorf_110488-70-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-09-11",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1171",
+   "name": "PLA: NA_Diuron_330-54-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1210",
+   "name": "PLA: A_Fenhexamida_126833-17-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1241",
+   "name": "PLA: A_Fluopicolida_239110-15-7",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1242",
+   "name": "PLA: A_Fluopiran_658066-35-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1243",
+   "name": "PLA: A_Fluroxipir_69377-81-7",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1258",
+   "name": "PLA: A_Glifosato_1071-83-6",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1283",
+   "name": "PLA: NA_Imidacloprid_138261-41-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1306",
+   "name": "PLA: A_Malation_121-75-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1323",
+   "name": "PLA: A_Metalaxil_57837-19-1",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1335",
+   "name": "PLA: NA_Metolacloro_51218-45-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1370",
+   "name": "PLA: A_Oxifluorfen_42874-03-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1381",
+   "name": "PLA: A_Penoxsulan_219714-96-2",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1399",
+   "name": "PLA: A_Pirimetanil_53112-28-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1410",
+   "name": "PLA: NA_Prometon_1610-18-0",
+   "value": 0.017,
+   "unit": "µg/L",
+   "sampled_on": "2021-10-04",
+   "laboratory": "MICROAMBIENTE, S.L."
+  },
+  {
+   "code": "1440",
+   "name": "PLA: NA_Simazina_122-34-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1452",
+   "name": "PLA: A_Tebuconazol_107534-96-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1462",
+   "name": "PLA: NA_Terbumetona_33693-04-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1463",
+   "name": "MET: Terbumetona desetil_30125-64-5",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1464",
+   "name": "PLA: A_Terbutilazina_5915-41-3",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1466",
+   "name": "MET: Terbutilazina desetil o Desetil terbutilazina_30125-63-4",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1467",
+   "name": "PLA: NA_Terbutrina_886-50-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1472",
+   "name": "PLA: A_Tiabendazol_148-79-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1473",
+   "name": "PLA: NA_Tiacloprid_111988-49-9",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1592",
+   "name": "MET: Espirotetramato ketohidroxi_1172134-11-0",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  },
+  {
+   "code": "1609",
+   "name": "PLA: A_Flupiradifurona_951659-40-8",
+   "value": 0.0,
+   "unit": "µg/L",
+   "sampled_on": "2026-11-03",
+   "laboratory": "SERVICIOS PARA SALUD PÚBLICA NOVALAB, SLP"
+  }
+ ]
+}

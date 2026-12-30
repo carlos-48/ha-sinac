@@ -1,0 +1,45 @@
+name: Problema / Bug report
+description: Algo no funciona como esperas (puedes escribir en español, valencià/català o English)
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No publiques tu dirección**, tampoco en capturas o registros. El nombre de tu
+        red indica en qué zona vives: ponlo solo si no te importa que sea público.
+
+        *Do not post your address. The name of your network tells the area where you live.*
+
+        Los análisis los publica SINAC: si un valor te parece incorrecto, pregunta a tu
+        ayuntamiento o a tu compañía de agua.
+  - type: input
+    id: network
+    attributes:
+      label: Municipio y red (opcional) / Municipality and network (optional)
+      placeholder: Burjassot, RED DE DISTRIBUCIÓN DE BURJASSOT - 1
+  - type: input
+    id: version
+    attributes:
+      label: Versión de la integración / Integration version
+      placeholder: 2026.12.0
+    validations:
+      required: true
+  - type: input
+    id: ha
+    attributes:
+      label: Versión de Home Assistant / Home Assistant version
+      placeholder: 2026.12.4
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qué ocurre y qué esperabas / What happens and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnósticos y registro / Diagnostics and log
+      description: >-
+        Ajustes → Dispositivos y servicios → Calidad del agua (SINAC) → ⋮ → Descargar
+        diagnósticos. No incluyen tu municipio ni tu red. Arrastra aquí el archivo.

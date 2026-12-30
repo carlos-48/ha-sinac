@@ -1,0 +1,240 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "recommendation": {
+        "default": "mdi:clipboard-check-outline",
+        "state": {
+          "on": "mdi:clipboard-alert-outline"
+        }
+      }
+    },
+    "sensor": {
+      "latest_analysis": {
+        "default": "mdi:water-outline",
+        "state": {
+          "fit": "mdi:water-check",
+          "unfit": "mdi:water-alert"
+        }
+      },
+      "latest_analysis_date": {
+        "default": "mdi:calendar-check"
+      },
+      "localities": {
+        "default": "mdi:home-city-outline"
+      },
+      "last_check": {
+        "default": "mdi:clock-check-outline"
+      },
+      "operator": {
+        "default": "mdi:domain"
+      },
+      "origin": {
+        "default": "mdi:waves"
+      },
+      "escherichia_coli": {
+        "default": "mdi:bacteria-outline"
+      },
+      "enterococcus": {
+        "default": "mdi:bacteria-outline"
+      },
+      "clostridium_perfringens": {
+        "default": "mdi:bacteria-outline"
+      },
+      "legionella": {
+        "default": "mdi:bacteria-outline"
+      },
+      "acrylamide": {
+        "default": "mdi:flask-outline"
+      },
+      "antimony": {
+        "default": "mdi:flask-outline"
+      },
+      "arsenic": {
+        "default": "mdi:flask-outline"
+      },
+      "benzene": {
+        "default": "mdi:flask-outline"
+      },
+      "benzo_a_pyrene": {
+        "default": "mdi:flask-outline"
+      },
+      "bisphenol_a": {
+        "default": "mdi:flask-outline"
+      },
+      "boron": {
+        "default": "mdi:flask-outline"
+      },
+      "bromate": {
+        "default": "mdi:flask-outline"
+      },
+      "cadmium": {
+        "default": "mdi:flask-outline"
+      },
+      "cyanide": {
+        "default": "mdi:flask-outline"
+      },
+      "chlorate": {
+        "default": "mdi:flask-outline"
+      },
+      "chlorite": {
+        "default": "mdi:flask-outline"
+      },
+      "vinyl_chloride": {
+        "default": "mdi:flask-outline"
+      },
+      "copper": {
+        "default": "mdi:flask-outline"
+      },
+      "chromium": {
+        "default": "mdi:flask-outline"
+      },
+      "dichloroethane": {
+        "default": "mdi:flask-outline"
+      },
+      "epichlorohydrin": {
+        "default": "mdi:flask-outline"
+      },
+      "fluoride": {
+        "default": "mdi:flask-outline"
+      },
+      "mercury": {
+        "default": "mdi:flask-outline"
+      },
+      "microcystin_lr": {
+        "default": "mdi:flask-outline"
+      },
+      "nickel": {
+        "default": "mdi:flask-outline"
+      },
+      "nitrate": {
+        "default": "mdi:sprout-outline"
+      },
+      "nitrite": {
+        "default": "mdi:sprout-outline"
+      },
+      "lead": {
+        "default": "mdi:flask-outline"
+      },
+      "selenium": {
+        "default": "mdi:flask-outline"
+      },
+      "uranium": {
+        "default": "mdi:flask-outline"
+      },
+      "haloacetic_acids": {
+        "default": "mdi:flask-outline"
+      },
+      "polycyclic_aromatic_hydrocarbons": {
+        "default": "mdi:flask-outline"
+      },
+      "pfas": {
+        "default": "mdi:flask-outline"
+      },
+      "pesticides": {
+        "default": "mdi:flask-outline"
+      },
+      "trichloroethene_tetrachloroethene": {
+        "default": "mdi:flask-outline"
+      },
+      "trihalomethanes": {
+        "default": "mdi:flask-outline"
+      },
+      "coliform_bacteria": {
+        "default": "mdi:bacteria-outline"
+      },
+      "colony_count": {
+        "default": "mdi:bacteria-outline"
+      },
+      "somatic_coliphages": {
+        "default": "mdi:virus-outline"
+      },
+      "aluminium": {
+        "default": "mdi:flask-outline"
+      },
+      "ammonium": {
+        "default": "mdi:flask-outline"
+      },
+      "total_organic_carbon": {
+        "default": "mdi:flask-outline"
+      },
+      "combined_chlorine": {
+        "default": "mdi:beaker-outline"
+      },
+      "free_chlorine": {
+        "default": "mdi:beaker-outline"
+      },
+      "chloride": {
+        "default": "mdi:flask-outline"
+      },
+      "conductivity": {
+        "default": "mdi:flash-outline"
+      },
+      "iron": {
+        "default": "mdi:flask-outline"
+      },
+      "manganese": {
+        "default": "mdi:flask-outline"
+      },
+      "oxidisability": {
+        "default": "mdi:flask-outline"
+      },
+      "ph": {
+        "default": "mdi:ph"
+      },
+      "sodium": {
+        "default": "mdi:shaker-outline"
+      },
+      "sulfate": {
+        "default": "mdi:flask-outline"
+      },
+      "turbidity": {
+        "default": "mdi:blur"
+      },
+      "langelier_index": {
+        "default": "mdi:scale-balance"
+      },
+      "colour": {
+        "default": "mdi:palette-outline"
+      },
+      "odour": {
+        "default": "mdi:scent"
+      },
+      "taste": {
+        "default": "mdi:silverware-variant"
+      },
+      "gross_alpha": {
+        "default": "mdi:radioactive"
+      },
+      "residual_beta": {
+        "default": "mdi:radioactive"
+      },
+      "radon": {
+        "default": "mdi:radioactive"
+      },
+      "tritium": {
+        "default": "mdi:radioactive"
+      },
+      "indicative_dose": {
+        "default": "mdi:radioactive"
+      },
+      "calcium": {
+        "default": "mdi:flask-outline"
+      },
+      "hardness": {
+        "default": "mdi:water-opacity"
+      },
+      "magnesium": {
+        "default": "mdi:flask-outline"
+      },
+      "potassium": {
+        "default": "mdi:flask-outline"
+      },
+      "hardness_french": {
+        "default": "mdi:water-opacity"
+      },
+      "hardness_german": {
+        "default": "mdi:water-opacity"
+      }
+    }
+  }
+}

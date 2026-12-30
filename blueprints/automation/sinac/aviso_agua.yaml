@@ -1,0 +1,72 @@
+blueprint:
+  name: Calidad del agua (SINAC) - Aviso de recomendación o análisis no apto
+  description: >-
+    Ejecuta una acción (por ejemplo, enviar una notificación al móvil) cuando SINAC
+    publica una recomendación sanitaria para tu red o cuando el último análisis pasa a
+    ser no apto. No es un sistema de alertas: los análisis se publican días o semanas
+    después de tomar la muestra.
+  domain: automation
+  author: carlos-48
+  source_url: https://github.com/carlos-48/ha-sinac/blob/main/blueprints/automation/sinac/aviso_agua.yaml
+  homeassistant:
+    min_version: 2026.12.0
+  input:
+    recommendation:
+      name: Recomendación sanitaria
+      selector:
+        entity:
+          filter:
+            - integration: sinac
+              domain: binary_sensor
+    analysis:
+      name: Último análisis
+      selector:
+        entity:
+          filter:
+            - integration: sinac
+              domain: sensor
+              device_class: enum
+    actions:
+      name: Acción
+      description: >-
+        Puedes usar las variables title y message, con el texto ya preparado. Por
+        defecto crea una notificación en Home Assistant.
+      default:
+        - action: persistent_notification.create
+          data:
+            title: "{{ title }}"
+            message: "{{ message }}"
+      selector:
+        action: {}
+
+mode: queued
+max: 10
+
+triggers:
+  - trigger: state
+    entity_id: !input recommendation
+    to: "on"
+    not_from: unavailable
+  - trigger: state
+    entity_id: !input analysis
+    to: "unfit"
+    not_from: unavailable
+
+variables:
+  analysis: !input analysis
+
+actions:
+  # Los dos sensores cambian a la vez: se espera a que ambos tengan los datos nuevos.
+  - delay: 1
+  - variables:
+      title: "Calidad del agua: {{ trigger.to_state.name }}"
+      message: >-
+        {% set day = state_attr(analysis, 'sampled_on') %}
+        {% set point = state_attr(analysis, 'sampling_point') %}
+        {{ trigger.to_state.attributes.official_text }}
+
+        Último análisis: {{ day.strftime('%d/%m/%Y') if day else 'sin fecha' -}}
+        {{ ', en ' ~ point if point }}.
+
+        Describe esa muestra y ese punto. Sigue las indicaciones de tu ayuntamiento.
+  - sequence: !input actions
