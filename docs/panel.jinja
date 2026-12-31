@@ -1,0 +1,143 @@
+{#- Panel de calidad del agua (SINAC) para Home Assistant.
+    Pega todo este texto en el editor de plantillas y copia el resultado.
+    Instrucciones: https://github.com/carlos-48/ha-sinac/blob/main/docs/panel.md -#}
+{#- Si tienes varias redes, cambia el 0 por 1 para la segunda, 2 para la tercera... -#}
+{%- set red = 0 -%}
+{#- Para añadirlo como vista a un panel que ya tienes, cambia false por true. -#}
+{%- set solo_vista = false -%}
+
+{%- set aparato = (integration_entities('sinac') | map('device_id') | reject('none') | unique | list)[red] -%}
+{%- set prefijo = (device_attr(aparato, 'name_by_user') or device_attr(aparato, 'name')) ~ ' ' -%}
+{%- set ns = namespace(param={}, info={}, secciones=[]) -%}
+{%- for e in device_entities(aparato) if states[e] -%}
+  {%- set codigo = state_attr(e, 'sinac_code') -%}
+  {%- set unidad = state_attr(e, 'unit_of_measurement') -%}
+  {%- set nombre = states[e].name | replace(prefijo, '') -%}
+  {%- if codigo -%}
+    {%- set clave = codigo ~ {'°fH': 'f', '°dH': 'd'}.get(unidad, '') -%}
+    {%- set ns.param = dict(ns.param, **{clave: {'e': e, 'nombre': nombre}}) -%}
+  {%- else -%}
+    {%- set clave = 'recomendacion' if e.startswith('binary_sensor.')
+        else 'boton' if e.startswith('button.')
+        else 'analisis' if state_attr(e, 'analysis_type')
+        else 'localidades' if state_attr(e, 'localities') is not none
+        else 'consulta' if state_attr(e, 'device_class') == 'timestamp'
+        else 'fecha' if nombre in ('Datos más recientes', 'Newest data', 'Dades més recents')
+        else 'otra' -%}
+    {%- set ns.info = dict(ns.info, **{clave: {'e': e, 'nombre': nombre}}) -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- macro numero(x) -%}{{ ('%g' | format(x)) | replace('.', ',') }}{%- endmacro -%}
+
+{#- El último valor, dibujado desde la fecha de su muestra hasta hoy. -#}
+{%- set ultima = "const v = parseFloat(entity.state); const d = entity.attributes.sampled_on; if (isNaN(v) || !d) return []; return [[new Date(d + 'T12:00:00').getTime(), v], [Date.now(), v]];" -%}
+
+{%- macro grafico(clave, color, grande) -%}
+  {%- set p = ns.param[clave] -%}
+  {%- set valor = states(p.e) | float(0) -%}
+  {%- set maximo = state_attr(p.e, 'legal_limit') -%}
+  {%- set minimo = state_attr(p.e, 'legal_minimum') -%}
+  {%- set g = namespace(lineas=[]) -%}
+  {%- for y, texto in [(maximo, 'Límite'), (minimo, 'Mínimo')] if y is not none -%}
+    {%- set g.lineas = g.lineas + [{'y': y, 'borderColor': '#e53935', 'strokeDashArray': 4, 'label': {
+        'text': texto ~ ' ' ~ numero(y), 'position': 'left', 'textAnchor': 'start', 'borderWidth': 0,
+        'style': {'background': 'transparent', 'color': '#e53935', 'fontSize': '10px'}}}] -%}
+  {%- endfor -%}
+  {%- if minimo is not none -%}
+    {%- set margen = (maximo - minimo) * 0.15 -%}
+    {%- set eje = {'min': '~' ~ '%g' | format(minimo - margen), 'max': '~' ~ '%g' | format(maximo + margen)} -%}
+  {%- else -%}
+    {%- set eje = {'min': 0, 'max': '~' ~ '%g' | format(maximo * 1.15 if maximo else (valor * 1.5 or 1))} -%}
+  {%- endif -%}
+  {%- set decimales = [(states(p.e).split('.')[1] | length) if '.' in states(p.e) else 0, 1 if clave == '065d' else 4] | min -%}
+  {%- set serie = {'entity': p.e, 'name': p.nombre, 'color': color, 'type': 'line', 'curve': 'stepline',
+      'stroke_width': 3 if grande else 2, 'float_precision': decimales or (2 if maximo and maximo <= 1 else 0)} -%}
+  {{- {
+    'type': 'custom:apexcharts-card',
+    'graph_span': '9month',
+    'header': {'show': true, 'title': p.nombre, 'show_states': true, 'size': 'medium' if grande else 'small', 'states_align': 'start'},
+    'yaxis': [dict(eje, show=grande)],
+    'apex_config': {'annotations': {'yaxis': g.lineas}, 'legend': {'show': false}, 'grid': {'show': grande},
+                    'chart': {'animations': {'enabled': false}}},
+    'series': [
+      dict(serie, statistics={'type': 'mean', 'period': 'day', 'align': 'start'}, fill_raw='last',
+           show={'in_header': 'raw', 'name_in_header': false, 'legend_value': false}),
+      dict(serie, name=p.nombre ~ ' (última muestra)', data_generator=ultima,
+           show={'in_header': false, 'legend_value': false})
+    ],
+    'grid_options': {'columns': 12 if grande else 6, 'rows': 5 if grande else 3}
+  } | to_json -}}
+{%- endmacro -%}
+
+{%- macro ficha(clave, extra) -%}
+  {{- dict({'type': 'tile', 'entity': ns.info[clave].e, 'name': ns.info[clave].nombre,
+            'grid_options': {'columns': 12, 'rows': 1}}, **extra) | to_json -}}
+{%- endmacro -%}
+
+{%- set tabla -%}
+{% raw %}{% set ns = namespace(r=[]) %}
+{%- set aparato = device_id('ENTIDAD') %}
+{%- set prefijo = (device_attr(aparato, 'name_by_user') or device_attr(aparato, 'name')) ~ ' ' %}
+{%- for e in device_entities(aparato) if e.startswith('sensor.') and is_number(states(e)) and (state_attr(e, 'legal_limit') or 0) > 0 and state_attr(e, 'legal_minimum') is none -%}
+{%- set ns.r = ns.r + [[(100 * states(e) | float / state_attr(e, 'legal_limit')) | round(0) | int, e]] -%}
+{%- endfor -%}
+**Lo que está más cerca de su límite legal**
+
+| Parámetro | Valor / límite | % | Muestra |
+| :-- | --: | --: | --: |
+{% for p, e in (ns.r | sort(reverse=true))[:6] -%}
+{% set n = '**' if p >= 90 else '' -%}
+| {{ n }}{{ states[e].name | replace(prefijo, '') }}{{ n }} | {{ states(e) | replace('.', ',') }} / {{ '%g' | format(state_attr(e, 'legal_limit')) | replace('.', ',') }} {{ state_attr(e, 'unit_of_measurement') }} | {{ n }}{{ p }}{{ n }} | {{ state_attr(e, 'sampled_on').strftime('%d/%m/%y') if state_attr(e, 'sampled_on') else '—' }} |
+{% endfor %}{% endraw %}
+{%- endset -%}
+
+{#- Primera sección: el resumen. -#}
+{%- set r = namespace(t=[{'type': 'heading', 'heading': 'Agua del grifo', 'heading_style': 'title', 'icon': 'mdi:water-check'}]) -%}
+{%- for clave, extra in [
+    ('analisis', {'state_content': ['state', 'sampled_on'], 'color': 'light-blue'}),
+    ('recomendacion', {'color': 'red'}), ('fecha', {})] if clave in ns.info -%}
+  {%- set r.t = r.t + [ficha(clave, extra) | from_json] -%}
+{%- endfor -%}
+{%- if 'recomendacion' in ns.info -%}
+  {%- set r.t = r.t + [{'type': 'markdown',
+      'content': "{{ state_attr('" ~ ns.info.recomendacion.e ~ "', 'official_text') }}",
+      'visibility': [{'condition': 'state', 'entity': ns.info.recomendacion.e, 'state': 'on'}]}] -%}
+  {%- set r.t = r.t + [{'type': 'markdown', 'content': tabla | string | replace('ENTIDAD', ns.info.recomendacion.e)}] -%}
+{%- endif -%}
+{%- for clave, extra in [('localidades', {}), ('consulta', {}),
+    ('boton', {'hide_state': true, 'tap_action': {'action': 'perform-action', 'perform_action': 'button.press',
+               'target': {'entity_id': ns.info.get('boton', {}).get('e', '')}}})] if clave in ns.info -%}
+  {%- set r.t = r.t + [ficha(clave, extra) | from_json] -%}
+{%- endfor -%}
+{%- set r.t = r.t + [{'type': 'markdown', 'text_only': true, 'content': 'Fuente: SINAC, Ministerio de Sanidad. Integración no oficial. Los análisis se publican días o semanas después de la muestra. La línea roja es el límite legal (RD 3/2023).'}] -%}
+{%- set ns.secciones = [{'type': 'grid', 'cards': r.t}] -%}
+
+{#- Las demás secciones: título, icono, color y códigos de sus parámetros. Cámbialas a tu gusto. -#}
+{%- set grupos = [
+  ('Lo principal', 'mdi:star-outline', 'light-blue', ['045', '051', '065f', '026', '053', '047', '054', '037']),
+  ('Sales y minerales', 'mdi:shaker-outline', 'cyan', ['046', '052', '022', '064', '066', '067', '065', '065d', '055']),
+  ('Bacterias y virus', 'mdi:bacteria-outline', 'green', ['001', '002', '038', '003', '040', '039', '004']),
+  ('Aspecto, olor y sabor', 'mdi:eye-outline', 'teal', ['056', '057', '058']),
+  ('Desinfección y sus restos', 'mdi:beaker-outline', 'indigo', ['044', '015', '016', '012', '032']),
+  ('Nitrógeno y materia orgánica', 'mdi:sprout-outline', 'light-green', ['027', '042', '043', '050']),
+  ('Metales', 'mdi:flask-outline', 'blue-grey', ['029', '007', '023', '013', '019', '025', '006', '030', '031', '011', '018', '041', '048', '049']),
+  ('Plaguicidas, PFAS e industriales', 'mdi:factory', 'purple', ['034', '035', '033', '009', '008', '010', '005', '021', '017', '020', '036', '014']),
+  ('Radiactividad', 'mdi:radioactive', 'amber', ['059', '060', '061', '062', '063']),
+] -%}
+{%- set usados = grupos | map(attribute=3) | sum(start=[]) -%}
+{%- set otros = ns.param.keys() | reject('in', usados) | sort | list -%}
+{%- for titulo, icono, color, claves in grupos + [('Otros', 'mdi:dots-horizontal', 'grey', otros)] -%}
+  {%- set s = namespace(t=[]) -%}
+  {%- for clave in claves if clave in ns.param and is_number(states(ns.param[clave].e)) -%}
+    {%- set s.t = s.t + [grafico(clave, color, titulo == 'Lo principal') | from_json] -%}
+  {%- endfor -%}
+  {%- if s.t -%}
+    {%- set seccion = {'type': 'grid', 'cards': [{'type': 'heading', 'heading': titulo, 'heading_style': 'title', 'icon': icono}] + s.t} -%}
+    {%- set ns.secciones = ns.secciones + [dict(seccion, column_span=2) if titulo == 'Lo principal' else seccion] -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- set vista = {'title': 'Calidad del agua', 'path': 'calidad-agua', 'icon': 'mdi:water-check',
+                 'type': 'sections', 'max_columns': 3, 'sections': ns.secciones} -%}
+{{- (vista if solo_vista else {'views': [vista]}) | to_json -}}

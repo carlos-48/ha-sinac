@@ -74,6 +74,13 @@ entidades.
 La plantilla te avisa cuando SINAC publica una recomendación sanitaria para tu red o
 cuando el último análisis pasa a ser no apto. Llegará con el mismo retraso que los datos.
 
+## Panel con gráficos
+
+[![Panel de calidad del agua](docs/images/panel.png)](docs/panel.md)
+
+El código y las instrucciones paso a paso están en
+**[Panel de calidad del agua](docs/panel.md)**. Se prepara solo con tus entidades.
+
 ## Preguntas frecuentes
 
 ### ¿Cuál es mi red?
