@@ -8,7 +8,36 @@ de cada parámetro. No hay que escribir nada a mano: una plantilla prepara el c�
 
 ![Gráficos de los demás parámetros](images/panel-parametros.png)
 
-*Ejemplo con una red de Madrid, recién instalado.*
+*En el ordenador, con una red de Madrid y recién instalado.*
+
+<table>
+  <tr>
+    <td valign="top"><img src="images/movil-resumen.jpg" alt="Último análisis, recomendación sanitaria y lo más cerca de su límite" width="250"></td>
+    <td valign="top"><img src="images/movil-principal.jpg" alt="Cloro libre y pH" width="250"></td>
+    <td valign="top"><img src="images/movil-sales.jpg" alt="Sales y minerales" width="250"></td>
+  </tr>
+</table>
+
+*En el móvil, con los análisis de ocho meses. Al empezar, tus gráficos tendrán menos
+historia.*
+
+<details>
+<summary>Ver el resto de secciones en el móvil</summary>
+
+<table>
+  <tr>
+    <td valign="top"><img src="images/movil-principal-2.jpg" alt="Sulfato y conductividad" width="250"></td>
+    <td valign="top"><img src="images/movil-bacterias.jpg" alt="Bacterias y virus" width="250"></td>
+    <td valign="top"><img src="images/movil-aspecto.jpg" alt="Aspecto, olor, sabor y desinfección" width="250"></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="images/movil-materia-organica.jpg" alt="Nitrógeno, materia orgánica y metales" width="250"></td>
+    <td valign="top"><img src="images/movil-plaguicidas.jpg" alt="Plaguicidas, PFAS e industriales" width="250"></td>
+    <td valign="top"><img src="images/movil-radiactividad.jpg" alt="Radiactividad" width="250"></td>
+  </tr>
+</table>
+
+</details>
 
 ## Antes de empezar
 

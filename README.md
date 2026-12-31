@@ -78,6 +78,17 @@ cuando el último análisis pasa a ser no apto. Llegará con el mismo retraso qu
 
 [![Panel de calidad del agua](docs/images/panel.png)](docs/panel.md)
 
+<table>
+  <tr>
+    <td valign="top"><img src="docs/images/movil-resumen.jpg" alt="Último análisis, recomendación sanitaria y lo más cerca de su límite" width="250"></td>
+    <td valign="top"><img src="docs/images/movil-principal.jpg" alt="Cloro libre y pH" width="250"></td>
+    <td valign="top"><img src="docs/images/movil-sales.jpg" alt="Sales y minerales" width="250"></td>
+  </tr>
+</table>
+
+*En el móvil, con los análisis de ocho meses. Al empezar, tus gráficos tendrán menos
+historia.*
+
 El código y las instrucciones paso a paso están en
 **[Panel de calidad del agua](docs/panel.md)**. Se prepara solo con tus entidades.
 
