@@ -1,6 +1,9 @@
 {
   "domain": "sinac",
   "name": "Calidad del agua (SINAC)",
+  "after_dependencies": [
+    "recorder"
+  ],
   "categories": [
     "water",
     "local_services"
@@ -20,7 +23,7 @@
     "sinac"
   ],
   "requirements": [
-    "sinac-py==2026.12.1"
+    "sinac-py==2026.12.3"
   ],
-  "version": "2026.12.2"
+  "version": "2026.12.3"
 }

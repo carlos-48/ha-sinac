@@ -49,6 +49,7 @@ from .const import (
     SLOW_REPORT_SECONDS,
     STARTUP_DELAY_SECONDS,
 )
+from .history import SinacHistory
 from .store import Problem, SinacState, SinacStore
 
 if TYPE_CHECKING:
@@ -92,9 +93,10 @@ class SinacCoordinator(DataUpdateCoordinator[SinacState]):
         self._store = store
         self._municipality: str = entry.data[CONF_MUNICIPALITY]
         self._network_id: int = entry.data[CONF_NETWORK]
-        self._turn = hass.data.setdefault(_TURN, asyncio.Lock())
+        self.turn = hass.data.setdefault(_TURN, asyncio.Lock())
         self._checking = False
         self._forced = False
+        self.history = SinacHistory(hass, self)
         self.last_update_success = state.problem is None
         self._schedule(state.next_check)
         if hass.state is not CoreState.running and self.update_interval is not None:
@@ -144,7 +146,7 @@ class SinacCoordinator(DataUpdateCoordinator[SinacState]):
             self._checking = False
 
     async def _async_check(self, *, forced: bool) -> SinacState:
-        async with self._turn:
+        async with self.turn:
             now = dt_util.utcnow()
             state = self.data
             if (

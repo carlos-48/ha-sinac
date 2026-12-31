@@ -11,6 +11,7 @@ from homeassistant.helpers.aiohttp_client import async_create_clientsession
 from sinac import SinacClient
 
 from .coordinator import SinacConfigEntry, SinacCoordinator
+from .history import async_remove_history
 from .store import SinacStore
 
 if TYPE_CHECKING:
@@ -24,6 +25,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: SinacConfigEntry) -> Non
     store = SinacStore(hass, entry)
     client = SinacClient(async_create_clientsession(hass, cookie_jar=aiohttp.DummyCookieJar()))
     entry.runtime_data = SinacCoordinator(hass, entry, client, store, await store.async_load())
+    await entry.runtime_data.history.async_setup()
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
 
 
@@ -33,5 +35,6 @@ async def async_unload_entry(hass: HomeAssistant, entry: SinacConfigEntry) -> bo
 
 
 async def async_remove_entry(hass: HomeAssistant, entry: SinacConfigEntry) -> None:
-    """Forget the stored report."""
+    """Forget the stored report and analyses."""
     await SinacStore(hass, entry).async_remove()
+    await async_remove_history(hass, entry)

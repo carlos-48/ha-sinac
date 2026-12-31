@@ -8,7 +8,7 @@ de cada parámetro. No hay que escribir nada a mano: una plantilla prepara el c�
 
 ![Gráficos de los demás parámetros](images/panel-parametros.png)
 
-*En el ordenador, con una red de Madrid y recién instalado.*
+*En el ordenador, con una red de Madrid y solo el último análisis.*
 
 <table>
   <tr>
@@ -18,8 +18,7 @@ de cada parámetro. No hay que escribir nada a mano: una plantilla prepara el c�
   </tr>
 </table>
 
-*En el móvil, con los análisis de ocho meses. Al empezar, tus gráficos tendrán menos
-historia.*
+*En el móvil, con los análisis anteriores ya descargados.*
 
 <details>
 <summary>Ver el resto de secciones en el móvil</summary>
@@ -41,7 +40,7 @@ historia.*
 
 ## Antes de empezar
 
-- **Calidad del agua (SINAC)** 2026.12.2 o posterior, ya configurada y **con datos**: el
+- **Calidad del agua (SINAC)** 2026.12.3 o posterior, ya configurada y **con datos**: el
   sensor **Último análisis** no debe estar en desconocido.
 - La tarjeta **apexcharts-card**: búscala en **Ajustes → Marketplace** e instálala.
   Probado con la versión 3.2.0. Después recarga la página del navegador.
@@ -93,14 +92,17 @@ Si solo quieres algunos, activa esos: el panel usa los que encuentre.
 - **Secciones:** en la lista `grupos` de la plantilla están el título, el icono, el color y
   los códigos de cada sección. El código de un parámetro está en su atributo **Código
   SINAC**. La dureza en grados franceses es `065f` y en alemanes, `065d`.
+- **Periodo:** los gráficos muestran un año. Cambia `12month` en la plantilla por otro, por
+  ejemplo `36month`.
 - También puedes editar las tarjetas en el panel, como cualquier otra.
 
 ## Preguntas frecuentes
 
 ### ¿Por qué los gráficos están casi vacíos?
 
-Al principio solo se conoce el último valor, y se dibuja desde la fecha de su muestra. La
-línea crece con cada análisis nuevo. La integración no descarga los anteriores.
+Los análisis anteriores se descargan una sola vez, en segundo plano: espera unos 10
+minutos y recarga la página. No todos los análisis miden todos los parámetros, así que
+algunos tendrán pocos puntos. Si los de tu red son más antiguos, amplía el periodo.
 
 ### ¿Qué es la línea roja?
 
@@ -117,6 +119,6 @@ Falta la tarjeta o el navegador no la ha cargado. Instálala y recarga la págin
 
 ### El resultado es un error o faltan gráficos
 
-Comprueba que tienes la versión 2026.12.2 o posterior y que **Último análisis** tiene
+Comprueba que tienes la versión 2026.12.3 o posterior y que **Último análisis** tiene
 datos. Los parámetros en desconocido no se incluyen. Si sigue igual,
 [abre una incidencia](https://github.com/carlos-48/ha-sinac/issues).

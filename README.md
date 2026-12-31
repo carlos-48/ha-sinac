@@ -65,7 +65,17 @@ Si no aparece en el buscador, usa **Añadir desde enlace** y escribe
    según la red. Mientras tanto, los sensores aparecen como desconocidos.
 
 Puedes añadir varias redes. Para cambiar de red, **⋮ → Reconfigurar**: se conservan las
-entidades.
+entidades, y sus estadísticas se sustituyen por las de la red nueva.
+
+### Análisis anteriores
+
+La primera vez, la integración descarga también los análisis anteriores que SINAC lista
+para tu red, unos 25 como mucho, y los guarda en las estadísticas de Home Assistant con la
+fecha de su muestra. Va en segundo plano y tarda unos minutos, porque los pide de uno en
+uno. Solo lo hace una vez. Los sensores que actives después también los tendrán.
+
+Según la red, son de los últimos meses o de varios años. Aparecen en los gráficos de
+estadísticas, no en el historial de la entidad.
 
 ## Recibir un aviso
 
@@ -86,8 +96,7 @@ cuando el último análisis pasa a ser no apto. Llegará con el mismo retraso qu
   </tr>
 </table>
 
-*En el móvil, con los análisis de ocho meses. Al empezar, tus gráficos tendrán menos
-historia.*
+*En el móvil, con los análisis anteriores ya descargados.*
 
 El código y las instrucciones paso a paso están en
 **[Panel de calidad del agua](docs/panel.md)**. Se prepara solo con tus entidades.

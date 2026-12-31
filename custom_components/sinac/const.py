@@ -37,6 +37,11 @@ MIN_REQUEST_INTERVAL: Final = timedelta(hours=1)
 MIN_FORCED_INTERVAL: Final = timedelta(minutes=10)
 STARTUP_DELAY_SECONDS: Final = (60, 600)
 
+# The previous analyses are requested once, one by one. A report lists about 25 at most.
+HISTORY_PAUSE_SECONDS: Final = 12
+HISTORY_WAKE_SECONDS: Final = 5
+HISTORY_ATTEMPTS: Final = 3
+
 FAILURES_BEFORE_ISSUE: Final = 3
 OUTAGE_BEFORE_ISSUE: Final = timedelta(days=14)
 

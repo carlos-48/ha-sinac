@@ -17,11 +17,18 @@ async def async_get_config_entry_diagnostics(
     """Return the state of the checks, without anything that tells where the user lives."""
     state = entry.runtime_data.data
     report = state.report
+    history = entry.runtime_data.history.data
     data = state.to_dict()
     for key in ("report", "bulletin_id", "sampling_point"):
         del data[key]
     return {
         "checks": data,
+        "history": {
+            "pending": None if history.pending is None else len(history.pending),
+            "failures": history.failures,
+            "days": {code: len(days) for code, days in history.values.items()},
+            "imported": len(history.imported),
+        },
         "has_sampling_point": state.sampling_point is not None,
         "report": None
         if report is None

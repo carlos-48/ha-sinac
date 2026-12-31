@@ -3,6 +3,26 @@
 Versions use calendar versioning `YEAR.MONTH.PATCH` (for example `2026.12.0`,
 then `2026.12.1` for later fixes in the same month).
 
+## [2026.12.3] - 2026-12-31
+
+### Español
+
+- **Histórico para los gráficos:** la primera vez se descargan también los análisis
+  anteriores que SINAC lista para tu red y se guardan en las estadísticas con la fecha de
+  su muestra. Funciona en segundo plano, tarda unos minutos y solo se hace una vez. Si
+  ya tenías la integración, se descargan al actualizar.
+- Al cambiar de red con **Reconfigurar**, las estadísticas de la red anterior se borran para
+  no mezclarlas con las de la nueva.
+
+### English
+
+- **History for the charts:** the first time, the previous analyses that SINAC lists for
+  your network are also downloaded and added to the statistics with the date of their
+  sample. It works in the background, takes a few minutes and is done only once. If you
+  already had the integration, they are downloaded when you update.
+- When you choose another network with **Reconfigure**, the statistics of the old one are
+  deleted, so they are not mixed with the new ones.
+
 ## [2026.12.2] - 2026-12-31
 
 ### Español

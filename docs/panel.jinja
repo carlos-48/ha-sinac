@@ -55,7 +55,7 @@
       'stroke_width': 3 if grande else 2, 'float_precision': decimales or (2 if maximo and maximo <= 1 else 0)} -%}
   {{- {
     'type': 'custom:apexcharts-card',
-    'graph_span': '9month',
+    'graph_span': '12month',
     'header': {'show': true, 'title': p.nombre, 'show_states': true, 'size': 'medium' if grande else 'small', 'states_align': 'start'},
     'yaxis': [dict(eje, show=grande)],
     'apex_config': {'annotations': {'yaxis': g.lineas}, 'legend': {'show': false}, 'grid': {'show': grande},

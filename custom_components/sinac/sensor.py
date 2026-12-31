@@ -285,6 +285,12 @@ class SinacParameterSensor(SinacEntity, SensorEntity):
         """Initialize the sensor."""
         super().__init__(coordinator, description, description.key)
 
+    @override
+    async def async_added_to_hass(self) -> None:
+        """Ask for the previous values."""
+        await super().async_added_to_hass()
+        self.async_on_remove(self.coordinator.history.async_add_sensor(self))
+
     @property
     def _parameter(self) -> Parameter | None:
         if self.report is None:
