@@ -3,6 +3,23 @@
 Versions use calendar versioning `YEAR.MONTH.PATCH` (for example `2026.12.0`,
 then `2026.12.1` for later fixes in the same month).
 
+## [2026.12.5] - 2026-12-31
+
+### Español
+
+- Los sensores usan el análisis más nuevo aunque SINAC no haya actualizado el último valor
+  en la ficha de la red. Pasaba sobre todo con la **dureza**, que podía ser de hacía meses.
+- Corregido: en esos casos, el gráfico tenía un escalón falso desde la versión 2026.12.4.
+  Se arregla solo al actualizar.
+
+### English
+
+- The sensors use the newest analysis even if SINAC has not updated the last value in the
+  report of the network. It happened mostly with the **hardness**, which could be months
+  old.
+- Fixed: in those cases, the chart had a false step since version 2026.12.4. It is
+  corrected when you update.
+
 ## [2026.12.4] - 2026-12-31
 
 ### Español

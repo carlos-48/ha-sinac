@@ -6,7 +6,7 @@ import asyncio
 import logging
 import random
 from bisect import bisect_right
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, replace
 from datetime import date, datetime, time, timedelta
 from math import isclose
 from statistics import fmean
@@ -73,6 +73,8 @@ class HistoryData:
     """Values by parameter code and day."""
     written: dict[str, dict[str, float]] = field(default_factory=dict)
     """Mean by sensor and day that is already in the statistics."""
+    changed_at: str | None = None
+    """Last time that the analyses could change the state of a sensor."""
 
     def to_dict(self) -> dict[str, Any]:
         """Return a JSON-serializable copy."""
@@ -146,11 +148,18 @@ class SinacHistory:
         self._entry.async_on_unload(async_at_started(self.hass, started))
 
     def _load(self, stored: dict[str, Any]) -> HistoryData:
-        if "known" in stored:
+        if "changed_at" in stored:
             return HistoryData(**stored)
+        now = dt_util.utcnow().isoformat()
+        if "known" in stored:
+            # In version 2026.12.4 the sensors ignored the analyses: correct those hours.
+            return replace(HistoryData(**stored), written={}, changed_at=now)
         # Version 2026.12.3 only downloaded the analyses of the first report.
         data = HistoryData(
-            pending=stored["pending"] or [], failures=stored["failures"], values=stored["values"]
+            pending=stored["pending"] or [],
+            failures=stored["failures"],
+            values=stored["values"],
+            changed_at=now,
         )
         days = {day for values in data.values.values() for day in values}
         report = self._coordinator.data.report
@@ -237,11 +246,26 @@ class SinacHistory:
             day = detail.sampled_on.isoformat()
             for code, value in report.official_values(detail).items():
                 data.values.setdefault(code, {}).setdefault(day, []).append(value)
+            data.changed_at = dt_util.utcnow().isoformat()
+            for sensor in self._sensors.values():
+                sensor.async_write_ha_state()
         if detail is not None or data.failures >= HISTORY_ATTEMPTS:
             data.failures = 0
             data.pending = [item for item in data.pending if item != bulletin_id]
         await self._async_save()
         return detail is not None
+
+    def newest(self, code: str) -> tuple[date, float] | None:
+        """Return the day and the mean of the newest analysis with a parameter.
+
+        SINAC does not always update the last value of the report. For example, the
+        hardness in French degrees of an analysis is not in the report.
+        """
+        days = self.data.values.get(code)
+        if not days:
+            return None
+        day = max(days)
+        return date.fromisoformat(day), fmean(days[day])
 
     def _days(self, code: str) -> dict[date, list[float]]:
         """Return the values of a parameter by day.
@@ -260,9 +284,11 @@ class SinacHistory:
         return days
 
     async def _async_import(self) -> None:
-        checked_at = self._coordinator.data.checked_at
+        changed_at = self._coordinator.data.checked_at or dt_util.utcnow()
+        if self.data.changed_at is not None:
+            changed_at = max(changed_at, datetime.fromisoformat(self.data.changed_at))
         # The hour in which the value changed has a mixture of both until it is corrected.
-        settled = (checked_at or dt_util.utcnow()).replace(
+        settled = changed_at.replace(
             minute=HISTORY_SETTLE_MINUTES, second=0, microsecond=0
         ) + timedelta(hours=1)
         wait = (settled - dt_util.utcnow()).total_seconds()

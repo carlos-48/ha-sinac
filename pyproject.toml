@@ -1,6 +1,6 @@
 [project]
 name = "ha-sinac"
-version = "2026.12.4"
+version = "2026.12.5"
 description = "Home Assistant integration for the official analyses of tap water in Spain (SINAC)."
 readme = "README.md"
 license = "MIT"

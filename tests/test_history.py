@@ -16,6 +16,7 @@ from homeassistant.components.recorder.models import (
 )
 from homeassistant.components.recorder.statistics import (
     async_import_statistics,
+    async_list_statistic_ids,
     statistics_during_period,
 )
 from homeassistant.const import CONF_UNIT_OF_MEASUREMENT
@@ -27,7 +28,7 @@ from sinac import Measurement, SinacConnectionError
 
 from custom_components.sinac.const import DOMAIN
 
-from .common import SOON, advance, entity_id, set_up
+from .common import SOON, advance, entity_id, set_up, state_of
 from .conftest import detail, load_report
 
 if TYPE_CHECKING:
@@ -306,6 +307,7 @@ async def _record(
     hass: HomeAssistant, statistic_id: str, start: datetime, hours: int, value: float
 ) -> None:
     """Write some hours as the recorder does."""
+    (known,) = await async_list_statistic_ids(hass, {statistic_id})
     async_import_statistics(
         hass,
         StatisticMetaData(
@@ -314,8 +316,8 @@ async def _record(
             name=None,
             source="recorder",
             statistic_id=statistic_id,
-            unit_class="conductivity",
-            unit_of_measurement="\u03bcS/cm",
+            unit_class=known["unit_class"],
+            unit_of_measurement=known["statistics_unit_of_measurement"],
         ),
         [
             StatisticData(start=start + timedelta(hours=hour), mean=value, min=value, max=value)
@@ -443,7 +445,7 @@ async def test_update_from_the_first_version_with_history(
     await hass.config_entries.async_unload(entry.entry_id)
     stored = hass_storage[STORE.format(entry.entry_id)]["data"]["data"]
     values = stored["values"]
-    del stored["known"], stored["written"]
+    del stored["known"], stored["written"], stored["changed_at"]
     stored["imported"] = ["047"]
 
     await hass.config_entries.async_setup(entry.entry_id)
@@ -454,4 +456,44 @@ async def test_update_from_the_first_version_with_history(
     history = entry.runtime_data.history.data
     assert set(history.known) == set(bulletins)
     assert history.values == values
+    await advance(hass, frozen, timedelta(hours=2))
     assert "047" in history.written
+
+
+async def test_sensor_uses_a_newer_analysis_than_the_report(
+    hass: HomeAssistant,
+    entry: MockConfigEntry,
+    frozen: FrozenDateTimeFactory,
+    bulletins: dict[int, BulletinDetail],
+    hass_storage: dict[str, Any],
+) -> None:
+    # The report has 420 mg/L of June, and the analyses of December are newer.
+    french = Measurement(name="I: Dureza (º franceses)", value=43.5, unit="ºf")
+    for number, item in bulletins.items():
+        bulletins[number] = replace(item, measurements=(french,))
+    await set_up(hass, entry, frozen)
+    assert state_of(hass, entry, "065").state == "420"
+    await advance(hass, frozen, SOON)
+    state = state_of(hass, entry, "065")
+    assert state.state == "435"
+    assert state.attributes["sampled_on"] == date(2026, 12, 14)
+    assert state.attributes["laboratory"] is None
+
+    # Version 2026.12.4 left hours with the value of the report after correcting others.
+    await advance(hass, frozen, timedelta(hours=2))
+    hardness = entity_id(hass, entry, "065")
+    await hass.config_entries.async_unload(entry.entry_id)
+    stored = hass_storage[STORE.format(entry.entry_id)]["data"]["data"]
+    assert stored["written"]
+    del stored["changed_at"]
+    today = dt_util.start_of_local_day()
+    await _record(hass, hardness, today, 3, 420)
+    await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    assert state_of(hass, entry, "065").state == "435"
+    await advance(hass, frozen, SOON)
+    rows = await _all_rows(hass, hardness)
+    assert {rows[today + timedelta(hours=hour)] for hour in range(3)} == {435}
+    assert not entry.runtime_data.history.data.written
+    await advance(hass, frozen, timedelta(hours=2))
+    assert "065" in entry.runtime_data.history.data.written

@@ -298,14 +298,24 @@ class SinacParameterSensor(SinacEntity, SensorEntity):
         return self.report.parameters.get(self.entity_description.info.code)
 
     @property
+    def _newer(self) -> tuple[date, float] | None:
+        """Return the day and the value of an analysis that is newer than the report."""
+        newest = self.coordinator.history.newest(self.entity_description.info.code)
+        parameter = self._parameter
+        if newest is None or parameter is None or parameter.sampled_on is None:
+            return None
+        return newest if newest[0] > parameter.sampled_on else None
+
+    @property
     @override
     def native_value(self) -> float | None:
         """Return the last value, unless it is too old."""
         parameter = self._parameter
-        if parameter is None or not is_recent(parameter.sampled_on):
-            return None
-        value = parameter.official_value
-        if value is None:
+        sampled_on = parameter.sampled_on if parameter else None
+        value = parameter.official_value if parameter else None
+        if newer := self._newer:
+            sampled_on, value = newer
+        if value is None or not is_recent(sampled_on):
             return None
         value /= self.entity_description.divisor
         return int(value) if value.is_integer() else value
@@ -318,9 +328,10 @@ class SinacParameterSensor(SinacEntity, SensorEntity):
         if parameter is None:
             return None
         info = self.entity_description.info
+        newer = self._newer
         attributes: dict[str, Any] = {
-            "sampled_on": parameter.sampled_on,
-            "laboratory": parameter.laboratory,
+            "sampled_on": newer[0] if newer else parameter.sampled_on,
+            "laboratory": None if newer else parameter.laboratory,
             "sinac_code": info.code,
         }
         if info.lower_limit is not None:
