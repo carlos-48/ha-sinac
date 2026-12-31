@@ -3,6 +3,21 @@
 Versions use calendar versioning `YEAR.MONTH.PATCH` (for example `2026.12.0`,
 then `2026.12.1` for later fixes in the same month).
 
+## [2026.12.2] - 2026-12-31
+
+### Español
+
+- Corregido: los valores muy pequeños, que SINAC publica como `1.0E-4`, aparecían como
+  desconocidos.
+- Cada parámetro muestra su código oficial en el atributo **Código SINAC**, útil en
+  plantillas y paneles porque no depende del idioma ni del nombre de la entidad.
+
+### English
+
+- Fixed: very small values, which SINAC publishes as `1.0E-4`, were shown as unknown.
+- Every parameter shows its official code in the **SINAC code** attribute, useful in
+  templates and dashboards because it does not depend on the language or the entity name.
+
 ## [2026.12.1] - 2026-12-31
 
 ### Español

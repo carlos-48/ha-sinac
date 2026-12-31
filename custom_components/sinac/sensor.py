@@ -277,7 +277,7 @@ class SinacParameterSensor(SinacEntity, SensorEntity):
     """Last value of a parameter."""
 
     entity_description: SinacParameterDescription
-    _unrecorded_attributes = frozenset({"laboratory", "legal_limit", "legal_minimum"})
+    _unrecorded_attributes = frozenset({"laboratory", "legal_limit", "legal_minimum", "sinac_code"})
 
     def __init__(
         self, coordinator: SinacCoordinator, description: SinacParameterDescription
@@ -307,7 +307,7 @@ class SinacParameterSensor(SinacEntity, SensorEntity):
     @property
     @override
     def extra_state_attributes(self) -> dict[str, Any] | None:
-        """Return the date and the laboratory of the sample, and the legal limits."""
+        """Return the date and the laboratory of the sample, the code and the legal limits."""
         parameter = self._parameter
         if parameter is None:
             return None
@@ -315,6 +315,7 @@ class SinacParameterSensor(SinacEntity, SensorEntity):
         attributes: dict[str, Any] = {
             "sampled_on": parameter.sampled_on,
             "laboratory": parameter.laboratory,
+            "sinac_code": info.code,
         }
         if info.lower_limit is not None:
             attributes["legal_minimum"] = info.lower_limit

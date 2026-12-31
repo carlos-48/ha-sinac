@@ -95,6 +95,7 @@ async def test_values_of_valencia(
     assert chlorine["sampled_on"] == date(2026, 12, 14)
     assert chlorine["laboratory"] == "GLOBAL OMNIUM SERVICIOS (GAMASER)"
     assert chlorine["legal_limit"] == 1
+    assert chlorine["sinac_code"] == "045"
     assert "SINAC" in chlorine["attribution"]
     ph = state_of(hass, entry, "051").attributes
     assert (ph["legal_minimum"], ph["legal_limit"]) == (6.5, 9.5)

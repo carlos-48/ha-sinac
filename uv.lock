@@ -1168,7 +1168,7 @@ wheels = [
 
 [[package]]
 name = "ha-sinac"
-version = "2026.12.1"
+version = "2026.12.2"
 source = { virtual = "." }
 
 [package.dev-dependencies]
@@ -1192,7 +1192,7 @@ dev = [
     { name = "pytest-homeassistant", specifier = "==2026.12.4" },
     { name = "pytest-timeout", specifier = ">=2.4" },
     { name = "ruff", specifier = ">=0.11" },
-    { name = "sinac-py", specifier = "==2026.12.0" },
+    { name = "sinac-py", specifier = "==2026.12.1" },
 ]
 
 [[package]]
@@ -2767,14 +2767,14 @@ wheels = [
 
 [[package]]
 name = "sinac-py"
-version = "2026.12.0"
+version = "2026.12.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/37/0b/d8aa394099cf7c1d3ed5b19529fcf0baf0bd9eccbc68c6be9f3fd22fa84e/sinac_py-2026.12.0.tar.gz", hash = "sha256:28db47823c514e8387a265b5b624f2e1241e43dd842fe76bce9e616665bd43d4", size = 125085, upload-time = "2026-12-30T23:58:49.304Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/6d/b513888d8ca9387fc07e6ce4b137215c414593d275d6f6d20d49ba189a5c/sinac_py-2026.12.1.tar.gz", hash = "sha256:41cab24b4c32d320347f1d61518295b5fc530c35be22e2ec37767f83c52f7841", size = 125270, upload-time = "2026-12-31T08:40:18.288Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/55/7e/a2b9d8707529c32c77fb4dca874048ca1b61f7e1ced170717fbd24942ff8/sinac_py-2026.12.0-py3-none-any.whl", hash = "sha256:27e6ca94b11275551b09bb07a2fcb07abeea324de78f33f4fb339503326307d9", size = 18747, upload-time = "2026-12-30T23:58:48.162Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/d8/151ea0ac6409d58141631b22048f05e14ff04db1baae3f3f0e66f6762b87/sinac_py-2026.12.1-py3-none-any.whl", hash = "sha256:a54598c03f1f97d302c2e94f0f6660951a76e31f3b42c3614bd69a540bdff690", size = 18797, upload-time = "2026-12-31T08:40:17.192Z" },
 ]
 
 [[package]]

@@ -1,6 +1,6 @@
 [project]
 name = "ha-sinac"
-version = "2026.12.1"
+version = "2026.12.2"
 description = "Home Assistant integration for the official analyses of tap water in Spain (SINAC)."
 readme = "README.md"
 license = "MIT"
@@ -9,7 +9,7 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "sinac-py==2026.12.0",
+    "sinac-py==2026.12.1",
     "mypy>=1.15",
     "pre-commit>=4.0",
     "pytest-cov>=7.0",
