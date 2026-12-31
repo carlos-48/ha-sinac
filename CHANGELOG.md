@@ -3,6 +3,22 @@
 Versions use calendar versioning `YEAR.MONTH.PATCH` (for example `2026.12.0`,
 then `2026.12.1` for later fixes in the same month).
 
+## [2026.12.1] - 2026-12-31
+
+### Español
+
+- Nuevo botón **Actualizar ahora**, para consultar SINAC sin esperar a la siguiente
+  consulta automática. Funciona en segundo plano y deja 10 minutos entre consultas.
+- Nuevo sensor **Datos más recientes**: la fecha de la muestra más nueva que ha
+  publicado SINAC para tu red, para saber si los datos son de hace 3 días o de hace 14.
+
+### English
+
+- New **Update now** button, to ask SINAC without waiting for the next automatic
+  check. It works in the background and leaves 10 minutes between requests.
+- New **Newest data** sensor: the date of the newest sample that SINAC has published
+  for your network, to know whether the data are 3 or 14 days old.
+
 ## [2026.12.0] - 2026-12-31
 
 ### Español

@@ -7,11 +7,13 @@ import logging
 import random
 from dataclasses import replace
 from datetime import timedelta
+from math import ceil
 from time import monotonic
 from typing import TYPE_CHECKING, NoReturn, override
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import CoreState, callback
+from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import issue_registry as ir
 from homeassistant.helpers.update_coordinator import (
     DataUpdateCoordinator,
@@ -39,6 +41,7 @@ from .const import (
     ISSUE_NOT_RESPONDING,
     ISSUE_WEBSITE_CHANGED,
     ISSUES,
+    MIN_FORCED_INTERVAL,
     MIN_REQUEST_INTERVAL,
     OUTAGE_BEFORE_ISSUE,
     RETRY_INTERVALS,
@@ -90,6 +93,8 @@ class SinacCoordinator(DataUpdateCoordinator[SinacState]):
         self._municipality: str = entry.data[CONF_MUNICIPALITY]
         self._network_id: int = entry.data[CONF_NETWORK]
         self._turn = hass.data.setdefault(_TURN, asyncio.Lock())
+        self._checking = False
+        self._forced = False
         self.last_update_success = state.problem is None
         self._schedule(state.next_check)
         if hass.state is not CoreState.running and self.update_interval is not None:
@@ -103,15 +108,48 @@ class SinacCoordinator(DataUpdateCoordinator[SinacState]):
         now = dt_util.utcnow()
         self.update_interval = max((next_check or now) - now, timedelta()) + _TIMER_MARGIN
 
+    @callback
+    def async_force_refresh(self) -> None:
+        """Ask SINAC now, in the background: it can take minutes to answer.
+
+        Raises:
+            HomeAssistantError: if SINAC is being asked or has just been asked.
+
+        """
+        if self._checking or self._forced:
+            raise HomeAssistantError(translation_domain=DOMAIN, translation_key="already_checking")
+        attempted_at = self.data.attempted_at
+        if attempted_at is not None:
+            wait = attempted_at + MIN_FORCED_INTERVAL - dt_util.utcnow()
+            if wait > timedelta():
+                raise HomeAssistantError(
+                    translation_domain=DOMAIN,
+                    translation_key="checked_recently",
+                    translation_placeholders={"minutes": str(ceil(wait / timedelta(minutes=1)))},
+                )
+        self._forced = True
+        self.config_entry.async_create_background_task(
+            self.hass, self.async_refresh(), f"{DOMAIN}_forced_refresh"
+        )
+
     @override
     async def _async_update_data(self) -> SinacState:
         # An unexpected exception must not repeat the request at once.
         self.update_interval = RETRY_INTERVALS[-1]
+        forced, self._forced = self._forced, False
+        self._checking = True
+        try:
+            return await self._async_check(forced=forced)
+        finally:
+            self._checking = False
+
+    async def _async_check(self, *, forced: bool) -> SinacState:
         async with self._turn:
             now = dt_util.utcnow()
             state = self.data
             if (
-                state.attempted_at is not None
+                not forced
+                and state.attempted_at is not None
                 and state.next_check is not None
                 and now < state.next_check
                 and now - state.attempted_at < MIN_REQUEST_INTERVAL

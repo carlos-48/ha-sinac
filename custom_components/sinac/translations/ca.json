@@ -68,6 +68,11 @@
         }
       }
     },
+    "button": {
+      "refresh": {
+        "name": "Actualitza ara"
+      }
+    },
     "sensor": {
       "latest_analysis": {
         "name": "Última anàlisi",
@@ -99,6 +104,9 @@
       },
       "latest_analysis_date": {
         "name": "Data de l'última anàlisi"
+      },
+      "newest_data": {
+        "name": "Dades més recents"
       },
       "localities": {
         "name": "Localitats proveïdes",
@@ -1024,6 +1032,12 @@
     }
   },
   "exceptions": {
+    "already_checking": {
+      "message": "SINAC ja està responent a una consulta. Pot tardar diversos minuts."
+    },
+    "checked_recently": {
+      "message": "SINAC s'ha consultat fa molt poc. Torna-ho a provar d'ací a {minutes} min."
+    },
     "update_failed": {
       "message": "No s'han pogut llegir les dades de SINAC: {error}"
     }

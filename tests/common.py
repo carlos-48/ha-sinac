@@ -36,7 +36,7 @@ async def set_up(
 
 def entity_id(hass: HomeAssistant, entry: MockConfigEntry, key: str) -> str:
     """Return the entity ID of a sensor."""
-    platform = "binary_sensor" if key == "recommendation" else "sensor"
+    platform = {"recommendation": "binary_sensor", "refresh": "button"}.get(key, "sensor")
     found = er.async_get(hass).async_get_entity_id(platform, DOMAIN, f"{entry.entry_id}_{key}")
     assert found is not None, key
     return found

@@ -68,6 +68,11 @@
         }
       }
     },
+    "button": {
+      "refresh": {
+        "name": "Actualizar ahora"
+      }
+    },
     "sensor": {
       "latest_analysis": {
         "name": "Último análisis",
@@ -99,6 +104,9 @@
       },
       "latest_analysis_date": {
         "name": "Fecha del último análisis"
+      },
+      "newest_data": {
+        "name": "Datos más recientes"
       },
       "localities": {
         "name": "Localidades abastecidas",
@@ -1024,6 +1032,12 @@
     }
   },
   "exceptions": {
+    "already_checking": {
+      "message": "SINAC ya está respondiendo a una consulta. Puede tardar varios minutos."
+    },
+    "checked_recently": {
+      "message": "SINAC se ha consultado hace muy poco. Vuelve a intentarlo dentro de {minutes} min."
+    },
     "update_failed": {
       "message": "No se han podido leer los datos de SINAC: {error}"
     }

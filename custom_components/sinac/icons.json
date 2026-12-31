@@ -8,6 +8,11 @@
         }
       }
     },
+    "button": {
+      "refresh": {
+        "default": "mdi:refresh"
+      }
+    },
     "sensor": {
       "latest_analysis": {
         "default": "mdi:water-outline",
@@ -18,6 +23,9 @@
       },
       "latest_analysis_date": {
         "default": "mdi:calendar-check"
+      },
+      "newest_data": {
+        "default": "mdi:calendar-clock"
       },
       "localities": {
         "default": "mdi:home-city-outline"

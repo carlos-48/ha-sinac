@@ -42,3 +42,4 @@ def test_every_entity_has_name_and_icon() -> None:
     keys |= {str(item.translation_key) for item in PARAMETER_SENSORS.values()}
     assert texts["sensor"].keys() == icons["sensor"].keys() == keys
     assert texts["binary_sensor"].keys() == icons["binary_sensor"].keys()
+    assert texts["button"].keys() == icons["button"].keys() == {"refresh"}

@@ -66,6 +66,18 @@ def _latest_date(state: SinacState) -> date | None:
     return latest.sampled_on if latest else None
 
 
+def _newest_data(state: SinacState) -> date | None:
+    """Return the date of the newest sample.
+
+    SINAC can publish values of an analysis before it lists the analysis itself.
+    """
+    if state.report is None:
+        return None
+    days = [bulletin.sampled_on for bulletin in state.report.bulletins]
+    days += [item.sampled_on for item in state.report.parameters.values() if item.sampled_on]
+    return max(days, default=None)
+
+
 def _latest_attributes(state: SinacState) -> dict[str, Any] | None:
     latest = state.report.latest if state.report else None
     if latest is None:
@@ -138,6 +150,12 @@ SENSORS = (
         translation_key="latest_analysis_date",
         device_class=SensorDeviceClass.DATE,
         value_fn=_latest_date,
+    ),
+    SinacSensorDescription(
+        key="newest_data",
+        translation_key="newest_data",
+        device_class=SensorDeviceClass.DATE,
+        value_fn=_newest_data,
     ),
     SinacSensorDescription(
         key="localities",

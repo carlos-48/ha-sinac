@@ -28,9 +28,11 @@ o no, cloro, dureza, pH, nitrato y más, siempre con su fecha. Para toda España
 | **Último análisis** | Apta, no apta u otra calificación, con su fecha, tipo y punto de muestreo |
 | **Recomendación sanitaria** | Si hay una recomendación oficial para tu red, con el texto íntegro |
 | **Fecha del último análisis** | |
+| **Datos más recientes** | Fecha de la muestra más nueva: te dice de cuándo son los datos |
 | **Cloro libre, pH, dureza, nitrato, conductividad, turbidez, *Escherichia coli*** | Último valor publicado, con la fecha de su muestra y el laboratorio |
 | **Localidades abastecidas** | Para comprobar que la red es la tuya |
-| **Última consulta a SINAC** | |
+| **Última consulta a SINAC** | Cuándo se preguntó por última vez, aunque no hubiera nada nuevo |
+| **Actualizar ahora** | Botón para consultar SINAC en ese momento |
 
 Hay más entidades **desactivadas**, que puedes activar en el dispositivo: dureza en
 grados franceses y alemanes, cloro combinado, sodio, sulfato, calcio, magnesio, plomo,
@@ -122,7 +124,9 @@ un año en la red que hemos comprobado.
 ### ¿Cada cuánto se actualiza?
 
 Una vez al día, o cada tres días si tu red es de las lentas. Más a menudo no aportaría
-nada y cargaría un servicio público. Si SINAC falla, se conservan los últimos datos y se
+nada y cargaría un servicio público. Con el botón **Actualizar ahora** puedes adelantar
+la consulta, con 10 minutos entre una y otra; en las redes lentas, los datos tardan unos
+minutos en aparecer. Si SINAC falla, se conservan los últimos datos y se
 reintenta solo.
 
 ## Privacidad

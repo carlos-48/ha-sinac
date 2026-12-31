@@ -29,6 +29,8 @@ ENABLED = {
     "recommendation",
     "latest_analysis",
     "latest_analysis_date",
+    "newest_data",
+    "refresh",
     "localities",
     "last_check",
     "001",
@@ -142,6 +144,26 @@ async def test_recommendation(
     client.get_report.return_value = replace(load_report("valencia"), recommendation=text)
     await set_up(hass, entry, frozen)
     assert state_of(hass, entry, "recommendation").state == state
+
+
+async def test_newest_data_can_be_newer_than_the_listed_analyses(
+    hass: HomeAssistant, client: MagicMock, entry: MockConfigEntry, frozen: FrozenDateTimeFactory
+) -> None:
+    await set_up(hass, entry, frozen)
+    assert state_of(hass, entry, "newest_data").state == "2026-12-14"
+
+    report = load_report("valencia")
+    parameters = dict(report.parameters)
+    parameters["045"] = replace(parameters["045"], sampled_on=date(2026, 12, 22))
+    parameters["026"] = replace(parameters["026"], sampled_on=None)
+    client.get_report.return_value = replace(report, parameters=parameters)
+    await advance(hass, frozen, timedelta(days=1, minutes=1))
+    assert state_of(hass, entry, "newest_data").state == "2026-12-22"
+    assert state_of(hass, entry, "latest_analysis_date").state == "2026-12-14"
+
+    client.get_report.return_value = replace(report, parameters={}, bulletins=())
+    await advance(hass, frozen, timedelta(days=1, minutes=1))
+    assert state_of(hass, entry, "newest_data").state == "unknown"
 
 
 async def test_old_values_are_unknown_but_keep_their_date(

@@ -33,6 +33,8 @@ RETRY_INTERVALS: Final = (
     timedelta(days=1),
 )
 MIN_REQUEST_INTERVAL: Final = timedelta(hours=1)
+# The button skips the interval above, but SINAC is a public service.
+MIN_FORCED_INTERVAL: Final = timedelta(minutes=10)
 STARTUP_DELAY_SECONDS: Final = (60, 600)
 
 FAILURES_BEFORE_ISSUE: Final = 3

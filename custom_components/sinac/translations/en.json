@@ -68,6 +68,11 @@
         }
       }
     },
+    "button": {
+      "refresh": {
+        "name": "Update now"
+      }
+    },
     "sensor": {
       "latest_analysis": {
         "name": "Latest analysis",
@@ -99,6 +104,9 @@
       },
       "latest_analysis_date": {
         "name": "Latest analysis date"
+      },
+      "newest_data": {
+        "name": "Newest data"
       },
       "localities": {
         "name": "Supplied localities",
@@ -1024,6 +1032,12 @@
     }
   },
   "exceptions": {
+    "already_checking": {
+      "message": "SINAC is already answering a request. It can take several minutes."
+    },
+    "checked_recently": {
+      "message": "SINAC was asked very recently. Try again in {minutes} min."
+    },
     "update_failed": {
       "message": "Could not read the data from SINAC: {error}"
     }
