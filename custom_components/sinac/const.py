@@ -40,7 +40,10 @@ STARTUP_DELAY_SECONDS: Final = (60, 600)
 # The previous analyses are requested once, one by one. A report lists about 25 at most.
 HISTORY_PAUSE_SECONDS: Final = 12
 HISTORY_WAKE_SECONDS: Final = 5
+HISTORY_BUSY_SECONDS: Final = 60
 HISTORY_ATTEMPTS: Final = 3
+# The recorder writes the statistics of an hour just after it ends.
+HISTORY_SETTLE_MINUTES: Final = 5
 
 FAILURES_BEFORE_ISSUE: Final = 3
 OUTAGE_BEFORE_ISSUE: Final = timedelta(days=14)

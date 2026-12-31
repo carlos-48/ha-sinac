@@ -1,12 +1,15 @@
-"""Previous analyses of a network, downloaded once for the charts."""
+"""Analyses of a network, in the statistics of the day of their sample."""
 
 from __future__ import annotations
 
 import asyncio
 import logging
 import random
+from bisect import bisect_right
 from dataclasses import asdict, dataclass, field
 from datetime import date, datetime, time, timedelta
+from math import isclose
+from statistics import fmean
 from typing import TYPE_CHECKING, Any
 
 from homeassistant.components.recorder import DOMAIN as RECORDER_DOMAIN
@@ -20,6 +23,7 @@ from homeassistant.components.recorder.statistics import (
     UNIT_CLASS_TO_UNIT_CONVERTER,
     async_import_statistics,
     async_list_statistic_ids,
+    statistics_during_period,
 )
 from homeassistant.core import CoreState, callback
 from homeassistant.helpers import entity_registry as er
@@ -35,12 +39,15 @@ from .const import (
     CONF_NETWORK,
     DOMAIN,
     HISTORY_ATTEMPTS,
+    HISTORY_BUSY_SECONDS,
     HISTORY_PAUSE_SECONDS,
+    HISTORY_SETTLE_MINUTES,
     HISTORY_WAKE_SECONDS,
     STARTUP_DELAY_SECONDS,
 )
 
 if TYPE_CHECKING:
+    from homeassistant.components.recorder.statistics import StatisticsRow
     from homeassistant.config_entries import ConfigEntry
     from homeassistant.core import CALLBACK_TYPE, HomeAssistant
 
@@ -56,18 +63,24 @@ STORE_VERSION = 1
 class HistoryData:
     """Progress of the download and the values, kept between restarts."""
 
-    pending: list[int] | None = None
-    """Analyses to download; ``None`` until the first report tells them."""
+    known: list[int] = field(default_factory=list)
+    """Analyses that have been seen in a report."""
+    pending: list[int] = field(default_factory=list)
+    """Analyses to download."""
     failures: int = 0
     """Times in a row that the first pending analysis failed."""
     values: dict[str, dict[str, list[float]]] = field(default_factory=dict)
     """Values by parameter code and day."""
-    imported: list[str] = field(default_factory=list)
-    """Sensors that already have the values in their statistics."""
+    written: dict[str, dict[str, float]] = field(default_factory=dict)
+    """Mean by sensor and day that is already in the statistics."""
 
     def to_dict(self) -> dict[str, Any]:
         """Return a JSON-serializable copy."""
         return asdict(self)
+
+
+def _noon(day: date) -> datetime:
+    return datetime.combine(day, time(12), dt_util.get_default_time_zone())
 
 
 def _store(hass: HomeAssistant, entry: ConfigEntry) -> Store[dict[str, Any]]:
@@ -80,9 +93,10 @@ async def async_remove_history(hass: HomeAssistant, entry: ConfigEntry) -> None:
 
 
 class SinacHistory:
-    """Download the analyses listed in the first report and fill the statistics.
+    """Download the analyses listed in the reports and fill the statistics.
 
-    The analyses published later are recorded by Home Assistant like any other state.
+    An analysis is published days or weeks after its sample. Meanwhile, the recorder
+    writes the previous value every hour, so those hours are corrected afterwards.
     """
 
     def __init__(self, hass: HomeAssistant, coordinator: SinacCoordinator) -> None:
@@ -97,6 +111,7 @@ class SinacHistory:
         self._sensors: dict[str, SinacParameterSensor] = {}
         self._ready = False
         self._timer: CALLBACK_TYPE | None = None
+        self._due: datetime | None = None
         self._task: asyncio.Task[None] | None = None
 
     async def async_setup(self) -> None:
@@ -105,7 +120,7 @@ class SinacHistory:
             return
         stored = await self._store.async_load()
         if stored is not None and stored["network"] == self._network_id:
-            self.data = HistoryData(**stored["data"])
+            self.data = self._load(stored["data"])
         elif stored is not None:
             # The entities are the same, but their statistics are of another network.
             registry = er.async_get(self.hass)
@@ -129,6 +144,22 @@ class SinacHistory:
             self._wake(delay)
 
         self._entry.async_on_unload(async_at_started(self.hass, started))
+
+    def _load(self, stored: dict[str, Any]) -> HistoryData:
+        if "known" in stored:
+            return HistoryData(**stored)
+        # Version 2026.12.3 only downloaded the analyses of the first report.
+        data = HistoryData(
+            pending=stored["pending"] or [], failures=stored["failures"], values=stored["values"]
+        )
+        days = {day for values in data.values.values() for day in values}
+        report = self._coordinator.data.report
+        data.known = data.pending + [
+            item.id
+            for item in (report.bulletins if report else ())
+            if item.id not in data.pending and item.sampled_on.isoformat() in days
+        ]
+        return data
 
     async def _async_save(self) -> None:
         await self._store.async_save({"network": self._network_id, "data": self.data.to_dict()})
@@ -155,13 +186,18 @@ class SinacHistory:
     @callback
     def _wake(self, delay: float = HISTORY_WAKE_SECONDS) -> None:
         """Continue in a moment, when the new sensors have a state."""
-        if not self._ready or self._timer is not None:
+        due = dt_util.utcnow() + timedelta(seconds=delay)
+        if not self._ready or (self._timer and self._due and self._due <= due):
             return
+        self._cancel_timer()
+        self._due = due
 
         @callback
         def run(_: datetime) -> None:
             self._timer = None
-            if self._task is None or self._task.done():
+            if self._task is not None and not self._task.done():
+                self._wake(HISTORY_BUSY_SECONDS)
+            else:
                 self._task = self._entry.async_create_background_task(
                     self.hass, self._async_run(), f"{DOMAIN}_history"
                 )
@@ -172,9 +208,10 @@ class SinacHistory:
         report = self._coordinator.data.report
         if report is None:
             return
-        if self.data.pending is None and report.bulletins:
-            newest_first = sorted(report.bulletins, key=lambda item: item.sampled_on, reverse=True)
-            self.data.pending = [item.id for item in newest_first]
+        newest_first = sorted(report.bulletins, key=lambda item: item.sampled_on, reverse=True)
+        if new := [item.id for item in newest_first if item.id not in self.data.known]:
+            self.data.known += new
+            self.data.pending = new + self.data.pending
             await self._async_save()
         while self.data.pending and self._coordinator.last_update_success:
             if not await self._async_download(self.data.pending[0]):
@@ -200,10 +237,9 @@ class SinacHistory:
             day = detail.sampled_on.isoformat()
             for code, value in report.official_values(detail).items():
                 data.values.setdefault(code, {}).setdefault(day, []).append(value)
-            data.imported = []
         if detail is not None or data.failures >= HISTORY_ATTEMPTS:
             data.failures = 0
-            data.pending = [item for item in data.pending or [] if item != bulletin_id]
+            data.pending = [item for item in data.pending if item != bulletin_id]
         await self._async_save()
         return detail is not None
 
@@ -224,42 +260,68 @@ class SinacHistory:
         return days
 
     async def _async_import(self) -> None:
-        tried: set[str] = set()
-        while todo := self._sensors.keys() - tried - set(self.data.imported):
-            key = min(todo)
-            tried.add(key)
-            if await self._async_import_sensor(self._sensors[key]):
-                self.data.imported.append(key)
-        if tried:
+        checked_at = self._coordinator.data.checked_at
+        # The hour in which the value changed has a mixture of both until it is corrected.
+        settled = (checked_at or dt_util.utcnow()).replace(
+            minute=HISTORY_SETTLE_MINUTES, second=0, microsecond=0
+        ) + timedelta(hours=1)
+        wait = (settled - dt_util.utcnow()).total_seconds()
+        changed = False
+        for key in sorted(self._sensors):
+            sensor = self._sensors.get(key)
+            if sensor is None:
+                continue
+            means = await self._async_import_sensor(sensor)
+            changed = changed or bool(means)
+            if means and wait <= 0:
+                self.data.written.setdefault(key, {}).update(means)
+        if changed and wait > 0:
+            self._wake(wait)
+        elif changed:
             await self._async_save()
 
-    async def _async_import_sensor(self, sensor: SinacParameterSensor) -> bool:
-        """Add the values to the statistics of a sensor, at noon of their day."""
+    async def _async_import_sensor(self, sensor: SinacParameterSensor) -> dict[str, float]:
+        """Write the new values in the statistics of a sensor and return their means."""
         description = sensor.entity_description
         days = self._days(description.info.code)
+        written = self.data.written.get(description.key, {})
+        limit = dt_util.utcnow() - timedelta(hours=2)
+        means = {
+            day: mean
+            for day, values in days.items()
+            if (mean := fmean(values)) != written.get(day.isoformat()) and _noon(day) <= limit
+        }
         found = await async_list_statistic_ids(self.hass, {sensor.entity_id})
-        if not days or not found:  # no data, or the recorder ignores the sensor
-            return False
+        if not means or not found:  # nothing new, or the recorder ignores the sensor
+            return {}
         unit, unit_class = found[0]["statistics_unit_of_measurement"], found[0]["unit_class"]
         native = sensor.native_unit_of_measurement
         factor = 1 / description.divisor
         if unit != native:
             converter = UNIT_CLASS_TO_UNIT_CONVERTER.get(unit_class)
             if converter is None or not {unit, native} <= converter.VALID_UNITS:
-                return False
+                return {}
             factor *= converter.convert(1, native, unit)
-        zone = dt_util.get_default_time_zone()
-        limit = dt_util.utcnow() - timedelta(hours=1)
         rows = [
             StatisticData(
-                start=start,
-                mean=sum(values) / len(values) * factor,
-                min=min(values) * factor,
-                max=max(values) * factor,
+                start=_noon(day),
+                mean=mean * factor,
+                min=min(days[day]) * factor,
+                max=max(days[day]) * factor,
             )
-            for day, values in sorted(days.items())
-            if (start := datetime.combine(day, time(12), zone)) <= limit
+            for day, mean in means.items()
         ]
+        recorded = await get_instance(self.hass).async_add_executor_job(
+            statistics_during_period,
+            self.hass,
+            dt_util.start_of_local_day(min(means)),
+            None,
+            {sensor.entity_id},
+            "hour",
+            {unit_class: unit} if unit_class else None,
+            {"mean"},
+        )
+        rows += self._corrections(description.info.code, days, recorded, sensor.entity_id, factor)
         async_import_statistics(
             self.hass,
             StatisticMetaData(
@@ -273,4 +335,35 @@ class SinacHistory:
             ),
             rows,
         )
-        return True
+        return {day.isoformat(): mean for day, mean in means.items()}
+
+    def _corrections(
+        self,
+        code: str,
+        days: dict[date, list[float]],
+        recorded: dict[str, list[StatisticsRow]],
+        statistic_id: str,
+        factor: float,
+    ) -> list[StatisticData]:
+        """Return the recorded hours that have the value of an older sample.
+
+        Only the hours that the recorder has written: it fails if it finds others.
+        """
+        report = self._coordinator.data.report
+        last = report.parameters.get(code) if report else None
+        samples = sorted(days)
+        rows = []
+        for row in recorded.get(statistic_id, []):
+            start = dt_util.utc_from_timestamp(row["start"])
+            day = dt_util.as_local(start).date()
+            sample = samples[bisect_right(samples, day) - 1]
+            if start == _noon(sample):
+                continue
+            value = fmean(days[sample])
+            if day != sample and last is not None and last.sampled_on == sample:
+                # The state of the sensor since then.
+                value = value if last.official_value is None else last.official_value
+            value *= factor
+            if not isclose(row["mean"] or 0, value, rel_tol=1e-6, abs_tol=1e-12):
+                rows.append(StatisticData(start=start, mean=value, min=value, max=value))
+        return rows

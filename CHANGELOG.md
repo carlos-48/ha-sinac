@@ -3,6 +3,24 @@
 Versions use calendar versioning `YEAR.MONTH.PATCH` (for example `2026.12.0`,
 then `2026.12.1` for later fixes in the same month).
 
+## [2026.12.4] - 2026-12-31
+
+### Español
+
+- **Cada análisis, en el día de su muestra:** en los gráficos de estadísticas, los análisis
+  nuevos aparecían en la fecha en que SINAC los publica. Ahora aparecen en la fecha de la
+  muestra, y se corrigen los días anotados mientras tanto con el valor antiguo.
+- Se descargan todos los análisis nuevos de la lista, no solo el último valor de cada
+  parámetro. Así no se pierden los intermedios ni los que se publican tarde.
+
+### English
+
+- **Every analysis on the day of its sample:** in the statistics charts, new analyses
+  appeared on the date when SINAC publishes them. Now they appear on the date of the
+  sample, and the days recorded meanwhile with the old value are corrected.
+- All the new analyses of the list are downloaded, not only the last value of every
+  parameter, so the ones in between and the ones published late are not lost.
+
 ## [2026.12.3] - 2026-12-31
 
 ### Español

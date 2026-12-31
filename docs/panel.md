@@ -100,9 +100,14 @@ Si solo quieres algunos, activa esos: el panel usa los que encuentre.
 
 ### ¿Por qué los gráficos están casi vacíos?
 
-Los análisis anteriores se descargan una sola vez, en segundo plano: espera unos 10
+Los análisis anteriores se descargan la primera vez, en segundo plano: espera unos 10
 minutos y recarga la página. No todos los análisis miden todos los parámetros, así que
 algunos tendrán pocos puntos. Si los de tu red son más antiguos, amplía el periodo.
+
+### ¿Qué fecha tiene cada valor?
+
+La del día en que se tomó la muestra. Como SINAC publica los análisis días o semanas
+después, los últimos días del gráfico pueden cambiar cuando llegue uno nuevo.
 
 ### ¿Qué es la línea roja?
 

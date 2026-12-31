@@ -67,15 +67,19 @@ Si no aparece en el buscador, usa **Añadir desde enlace** y escribe
 Puedes añadir varias redes. Para cambiar de red, **⋮ → Reconfigurar**: se conservan las
 entidades, y sus estadísticas se sustituyen por las de la red nueva.
 
-### Análisis anteriores
+### Histórico
 
-La primera vez, la integración descarga también los análisis anteriores que SINAC lista
-para tu red, unos 25 como mucho, y los guarda en las estadísticas de Home Assistant con la
-fecha de su muestra. Va en segundo plano y tarda unos minutos, porque los pide de uno en
-uno. Solo lo hace una vez. Los sensores que actives después también los tendrán.
+En las **estadísticas** de Home Assistant, cada análisis está en el día en que se tomó la
+muestra, aunque SINAC lo publique días o semanas después. Si hubo varias muestras el mismo
+día, verás la media, el mínimo y el máximo.
 
-Según la red, son de los últimos meses o de varios años. Aparecen en los gráficos de
-estadísticas, no en el historial de la entidad.
+La primera vez se descargan también los análisis anteriores que SINAC lista para tu red,
+unos 25 como mucho. Según la red, son de los últimos meses o de varios años. Va en segundo
+plano y tarda unos minutos, porque los pide de uno en uno. Después solo se descargan los
+nuevos. Los sensores que actives más tarde también tendrán el histórico.
+
+El **historial** de la entidad es distinto: muestra cuándo cambió el valor en tu Home
+Assistant, es decir, cuándo se publicó.
 
 ## Recibir un aviso
 

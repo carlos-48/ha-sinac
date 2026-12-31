@@ -24,10 +24,10 @@ async def async_get_config_entry_diagnostics(
     return {
         "checks": data,
         "history": {
-            "pending": None if history.pending is None else len(history.pending),
+            "pending": len(history.pending),
             "failures": history.failures,
             "days": {code: len(days) for code, days in history.values.items()},
-            "imported": len(history.imported),
+            "imported": len(history.written),
         },
         "has_sampling_point": state.sampling_point is not None,
         "report": None

@@ -3,13 +3,21 @@
 from __future__ import annotations
 
 from dataclasses import replace
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from typing import TYPE_CHECKING, Any
 from unittest.mock import patch
 
 import pytest
 from homeassistant.components.recorder import get_instance
-from homeassistant.components.recorder.statistics import statistics_during_period
+from homeassistant.components.recorder.models import (
+    StatisticData,
+    StatisticMeanType,
+    StatisticMetaData,
+)
+from homeassistant.components.recorder.statistics import (
+    async_import_statistics,
+    statistics_during_period,
+)
 from homeassistant.const import CONF_UNIT_OF_MEASUREMENT
 from homeassistant.core import CoreState
 from homeassistant.helpers import entity_registry as er
@@ -262,7 +270,7 @@ async def test_network_without_analyses_and_removal(
     await set_up(hass, entry, frozen)
     await advance(hass, frozen, SOON)
     history = entry.runtime_data.history.data
-    assert history.to_dict()["pending"] is None
+    assert history.to_dict()["pending"] == []
     client.get_bulletin.assert_not_called()
 
     client.get_report.return_value = load_report("valencia")
@@ -273,3 +281,177 @@ async def test_network_without_analyses_and_removal(
     await hass.config_entries.async_remove(entry.entry_id)
     await hass.async_block_till_done()
     assert STORE.format(entry.entry_id) not in hass_storage
+
+
+async def _all_rows(hass: HomeAssistant, statistic_id: str) -> dict[datetime, Any]:
+    """Return the mean of every hour in the statistics."""
+    await async_wait_recording_done(hass)
+    found = await get_instance(hass).async_add_executor_job(
+        statistics_during_period,
+        hass,
+        dt_util.utc_from_timestamp(0),
+        None,
+        {statistic_id},
+        "hour",
+        None,
+        {"mean"},
+    )
+    return {
+        dt_util.as_local(dt_util.utc_from_timestamp(row["start"])): row["mean"]
+        for row in found.get(statistic_id, [])
+    }
+
+
+async def _record(
+    hass: HomeAssistant, statistic_id: str, start: datetime, hours: int, value: float
+) -> None:
+    """Write some hours as the recorder does."""
+    async_import_statistics(
+        hass,
+        StatisticMetaData(
+            mean_type=StatisticMeanType.ARITHMETIC,
+            has_sum=False,
+            name=None,
+            source="recorder",
+            statistic_id=statistic_id,
+            unit_class="conductivity",
+            unit_of_measurement="\u03bcS/cm",
+        ),
+        [
+            StatisticData(start=start + timedelta(hours=hour), mean=value, min=value, max=value)
+            for hour in range(hours)
+        ],
+    )
+    await async_wait_recording_done(hass)
+
+
+def _publish(
+    client: MagicMock,
+    bulletins: dict[int, BulletinDetail],
+    samples: dict[int, tuple[date, float]],
+    last: tuple[date, float],
+) -> None:
+    """Add analyses to the report of the network."""
+    report = client.get_report.return_value
+    template = report.bulletins[0]
+    for number, (day, value) in samples.items():
+        result = Measurement(name="Conductividad", value=value, unit="µS/cm a 20ºC")
+        bulletins[number] = replace(detail(number), sampled_on=day, measurements=(result,))
+    new = tuple(
+        replace(template, id=number, sampled_on=day) for number, (day, _) in samples.items()
+    )
+    parameters = dict(report.parameters)
+    parameters["047"] = replace(parameters["047"], sampled_on=last[0], value=last[1])
+    client.get_report.return_value = replace(
+        report, bulletins=new + report.bulletins, parameters=parameters
+    )
+
+
+async def test_new_analysis_goes_to_the_day_of_its_sample(
+    hass: HomeAssistant,
+    client: MagicMock,
+    entry: MockConfigEntry,
+    frozen: FrozenDateTimeFactory,
+    bulletins: dict[int, BulletinDetail],
+) -> None:
+    await set_up(hass, entry, frozen)
+    await advance(hass, frozen, SOON)
+    conductivity = entity_id(hass, entry, "047")
+    await advance(hass, frozen, timedelta(hours=2))
+    before = client.get_bulletin.await_count
+    today = dt_util.start_of_local_day()
+
+    # The recorder writes the old value for ten days.
+    await _record(hass, conductivity, today, 240, 1000)
+    frozen.move_to(today + timedelta(days=10, minutes=30))
+    third, fifth = (today.date() + timedelta(days=days) for days in (3, 5))
+    _publish(client, bulletins, {91: (third, 700.0), 92: (third, 900.0)}, (third, 900.0))
+    await advance(hass, frozen, SOON)
+    await advance(hass, frozen, SOON)
+    # Each new analysis once, and the last one also with the report.
+    assert client.get_bulletin.await_count == before + 3
+
+    rows = await _all_rows(hass, conductivity)
+    for start, mean in rows.items():
+        if start >= today:
+            day = start.date()
+            assert mean == (1000 if day < third else 800 if day == third else 900), start
+    noon = await _rows_at_noon(hass, conductivity, third)
+    assert noon == pytest.approx((800, 700, 900))
+
+    # The hour of the change is written later with a mixture, and is corrected.
+    change = today + timedelta(days=10)
+    await _record(hass, conductivity, change, 1, 950)
+    await advance(hass, frozen, timedelta(hours=1))
+    assert (await _all_rows(hass, conductivity))[change] == 900
+
+    # An older sample that is published later only changes the days until the next one.
+    await _record(hass, conductivity, change + timedelta(hours=1), 47, 900)
+    frozen.move_to(today + timedelta(days=12, minutes=30))
+    second = today.date() + timedelta(days=2)
+    _publish(client, bulletins, {93: (second, 0.0)}, (third, 900.0))
+    await advance(hass, frozen, SOON)
+    await advance(hass, frozen, SOON)
+    rows = await _all_rows(hass, conductivity)
+    for start, mean in rows.items():
+        if start >= today:
+            day = start.date()
+            expected = (
+                1000 if day < second else 0 if day == second else 800 if day == third else 900
+            )
+            assert mean == expected, start
+    assert fifth in {start.date() for start in rows}
+
+    # Once corrected, it does not write again.
+    await advance(hass, frozen, timedelta(hours=2))
+    with patch("custom_components.sinac.history.async_import_statistics") as write:
+        await hass.config_entries.async_reload(entry.entry_id)
+        await hass.async_block_till_done()
+        await advance(hass, frozen, SOON)
+        write.assert_not_called()
+
+
+async def _rows_at_noon(
+    hass: HomeAssistant, statistic_id: str, day: date
+) -> tuple[float, float, float]:
+    found = await get_instance(hass).async_add_executor_job(
+        statistics_during_period,
+        hass,
+        dt_util.start_of_local_day(day) + timedelta(hours=12),
+        dt_util.start_of_local_day(day) + timedelta(hours=13),
+        {statistic_id},
+        "hour",
+        None,
+        {"mean", "min", "max"},
+    )
+    (row,) = found[statistic_id]
+    return row["mean"] or 0, row["min"] or 0, row["max"] or 0
+
+
+async def test_update_from_the_first_version_with_history(
+    hass: HomeAssistant,
+    client: MagicMock,
+    entry: MockConfigEntry,
+    frozen: FrozenDateTimeFactory,
+    bulletins: dict[int, BulletinDetail],
+    hass_storage: dict[str, Any],
+) -> None:
+    await set_up(hass, entry, frozen)
+    await advance(hass, frozen, SOON)
+    await advance(hass, frozen, timedelta(hours=2))
+    before = client.get_bulletin.await_count
+    await hass.config_entries.async_unload(entry.entry_id)
+    stored = hass_storage[STORE.format(entry.entry_id)]["data"]["data"]
+    values = stored["values"]
+    del stored["known"], stored["written"]
+    stored["imported"] = ["047"]
+
+    await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    await advance(hass, frozen, SOON)
+    # Nothing is downloaded or counted twice.
+    assert client.get_bulletin.await_count == before
+    history = entry.runtime_data.history.data
+    assert set(history.known) == set(bulletins)
+    assert history.values == values
+    assert "047" in history.written
